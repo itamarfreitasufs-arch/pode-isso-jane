@@ -5,3 +5,4 @@
   </FilesMatch>
 </IfModule>
 AddType application/wasm .wasm
+AddType application/manifest+json .webmanifest

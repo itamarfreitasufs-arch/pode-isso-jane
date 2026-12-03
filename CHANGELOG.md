@@ -2,6 +2,21 @@
 
 Resumo, da mais nova para a mais antiga. As notas completas de cada versão, com as baterias e os critérios, estão em [docs/historico_detalhado.md](docs/historico_detalhado.md).
 
+## 5.25 (27/11/2026, com acréscimos até 03/12/2026)
+- Caso real de estudante que refez o trabalho por causa da porcentagem do detector: ficha nova `sup_refazer` (graduação e pós, "Em parte"); `pf_detector` trata também de baixar a nota e mandar refazer; conceito `refazer` e conceito `detector` ampliado ("muita porcentagem de alta de IA"). Textos em `construir/sit_v525.py`, aplicados em `build.py` depois dos da 5.23.
+- Queixa de nota, reprovação ou refazer sem menção a IA recebe a mensagem `nota_sem_ia`, sem fichas.
+- Caixa "Consultar a norma" aceita até 600 caracteres (antes 200, o que cortava relatos longos antes da palavra IA).
+- Botão "Voltar" (`voltar.js`), sobretudo para o app instalado, e frase de apresentação no cabeçalho.
+- Rodapé: o link "Resolução CNE/CP nº 1/2026" passa a abrir o PDF oficial no site do CNE (https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf); o endereço do DOU levava a uma página quebrada.
+- Baterias d24 e k06: 24/24 e 6/6 (eram 9/24 e 1/6 na 5.24). `app/` byte a byte igual ao publicado em https://iaeduca.online/jane/ em 03/12/2026.
+
+## 5.24 (27/11/2026)
+- App instalável no celular (PWA), sem loja: `manifest.webmanifest`, ícones (`icones/`, gerados por `construir/icones_pwa.py`), metatags de instalação no `index.html` e `sw.js`.
+- `sw.js` busca primeiro na rede: com internet, sempre a versão publicada; a cópia guardada só é usada sem internet. Não intercepta o contador (`.php`) nem subpastas.
+- `instalar.js`: caixa "Baixe o Jane no celular", só em celular e fora do modo app. No Android, botão "Instalar" ou a dica do menu do Chrome; no iPhone, os dois passos do Safari. "Agora não" esconde a caixa por 30 dias; `?instalar=1` mostra a caixa; link "Instalar no celular" no rodapé.
+- Contador (`servidor/`): eventos `instalou` (aviso do navegador, só Android e computador) e `app` (primeira abertura pelo ícone, uma vez por aparelho), com o sistema (android, iphone, outro). Sem cookie e sem dado pessoal. O painel mostra a tabela "Instalações no celular", com a ressalva de que o número é aproximado.
+- Fichas, motor e banco iguais aos da 5.23; baterias e coerência interna (354/357) iguais.
+
 ## 5.23 (26/11/2026)
 - Correções do teste com alunos de graduação (itens 1 a 11 do parecer). Doze fichas da graduação passam a abrir com "Sim" ou "Não" claros (disciplina, TCC, EaD, prática, estágio, declarar, revisão, gravar aula, câmera, textos, reconhecimento facial, monitoramento) e a ficha de declarar na disciplina ganha modelo de declaração.
 - Cinco fichas novas na graduação: corrigir vírgulas e ortografia, resumir e fichar para estudar, como escrever a declaração (com modelo), texto da IA reescrito ("Não") e trabalho anulado ou zerado por uso de IA.

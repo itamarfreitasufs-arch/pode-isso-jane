@@ -10,6 +10,8 @@ Copie `conta.php`, `painel.php` e a pasta `contagem/` (com o `.htaccess`) para a
 
 `conta.php` soma, por dia, o tipo de uso (visita, perfil escolhido, ficha aberta, dúvida escrita, busca na norma), o perfil e o código da ficha, em `contagem/AAAA-MM.json`. **Não grava IP, navegador, hora, cookie nem nada do que a pessoa escreve.** Eventos e perfis fora da lista são recusados, e cada dia aceita no máximo 400 chaves. Uma visita é uma aba aberta; recarregar não conta de novo.
 
+Desde a 5.24, conta também a instalação no celular: `instalou` (aviso do navegador, só Android e computador) e `app` (primeira abertura pelo ícone, uma vez por aparelho), com o sistema (`android`, `iphone` ou `outro`). O número é aproximado.
+
 Por GET, `conta.php` devolve só o total de visitas, que o app mostra discreto no rodapé.
 
 ## Painel

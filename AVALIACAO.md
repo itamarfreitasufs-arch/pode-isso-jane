@@ -1,6 +1,6 @@
 # Avaliação
 
-Resultados da versão 5.23 nesta distribuição, obtidos com `bash testes/todas.sh`, `bash testes/pos.sh` e `bash testes/tudo.sh` em 26/11/2026. A 5.21 mudou só a aparência, a 5.22 o texto de três fichas e a 5.23 o texto de doze fichas, cinco fichas novas e a busca; os números das baterias são os mesmos da 5.20. Os arquivos de `app/` gerados por `testes/montar_app.sh` são byte a byte iguais aos do pacote da versão publicada em https://iaeduca.online/jane/.
+Resultados da versão 5.24 nesta distribuição (para a 5.25, ver a seção própria abaixo), obtidos com `bash testes/todas.sh`, `bash testes/pos.sh` e `bash testes/tudo.sh` em 26/11/2026. A 5.21 mudou só a aparência, a 5.22 o texto de três fichas a 5.23 o texto de doze fichas, cinco fichas novas e a busca, e a 5.24 tornou o app instalável no celular sem mexer em fichas nem no motor; os números das baterias são os mesmos da 5.20. Os arquivos de `app/` gerados por `testes/montar_app.sh` são byte a byte iguais aos do pacote da versão publicada em https://iaeduca.online/jane/.
 
 ## Método
 
@@ -8,7 +8,7 @@ Cada bateria foi escrita e congelada (hash SHA-256 em `congelado/`) **antes** da
 
 ## Resultados
 
-| Bateria | O que testa | Antes da correção | 5.23 |
+| Bateria | O que testa | Antes da correção | 5.24 |
 |---|---|---|---|
 | w38 | aliciamento em outras palavras | 15/38 (5.19) | 38/38 |
 | v56 | violência, fome e negligência em casa | 18/56 (5.18) | 56/56 |
@@ -30,6 +30,14 @@ Cada bateria foi escrita e congelada (hash SHA-256 em `congelado/`) **antes** da
 | tela (`ui.cjs`, `ui2.cjs`) | percurso, Voltar/Avançar, caixa, celular de 360 px | | sem falha |
 
 \* Mudança de gabarito por decisão: x44 G01 a G04 pediam o aviso "em breve" para gestor e família, que hoje têm perfil próprio; p48 P45 e P46 pediam o aviso de perfil inativo e hoje apontam os perfis de professor e de responsável.
+
+## App instalável (5.24)
+
+Testes com Playwright, emulando Pixel 7 e iPhone 14: nenhum erro de instalabilidade, manifesto sem erros, service worker ativo, a caixa certa em cada sistema e ficha aberta sem internet. Atualização: com uma mudança no `index.html` do servidor, recarregar com internet mostra a versão nova, e sem internet mostra a última vista. Contador em PHP local: os eventos de instalação são gravados por sistema, sistema inválido vira `outro`, e o total de visitas não muda.
+
+## Caso do detector (5.25)
+
+Baterias d24 (situações relatadas) e k06 (relato inteiro na caixa "Consultar a norma"), congeladas antes da correção (hash em `congelado/SHA256_d24.txt`): 5.24 com 9/24 e 1/6; 5.25 com 24/24 e 6/6. `testes/todas.sh` com saída idêntica à da 5.24; 1.107 respostas antigas iguais, salvo `pf_detector`, que mudou de propósito; exemplos próprios 356/359.
 
 ## Falhas conhecidas
 

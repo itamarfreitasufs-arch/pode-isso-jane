@@ -21,11 +21,13 @@ try {
 $nomes = ['basico' => 'Estudante · fundamental e médio', 'graduacao' => 'Estudante · graduação', 'pos' => 'Estudante · pós-graduação', 'profBasico' => 'Professor · fundamental e médio', 'profSuperior' => 'Professor · graduação e pós', 'gestorEscolar' => 'Gestor escolar', 'responsavel' => 'Pai, mãe ou responsável', '' => 'Sem perfil'];
 $tot = ['visita' => 0, 'perfil' => 0, 'ficha' => 0, 'escrita' => 0, 'busca' => 0];
 $porDia = []; $porPerfil = []; $fichas = [];
+$inst = ['instalou' => ['android' => 0, 'iphone' => 0, 'outro' => 0], 'app' => ['android' => 0, 'iphone' => 0, 'outro' => 0]];
 foreach ($dias as $dia => $chaves) {
   $linha = ['visita' => 0, 'ficha' => 0, 'escrita' => 0, 'busca' => 0];
   foreach ($chaves as $k => $n) {
     $partes = explode(':', $k);
     $e = $partes[0];
+    if (isset($inst[$e])) { $s = $partes[1] ?? 'outro'; if (isset($inst[$e][$s])) $inst[$e][$s] += $n; continue; }
     $p = ($partes[1] ?? '') !== '' && isset($nomes[$partes[1]]) ? $partes[1] : '';
     if (!isset($tot[$e])) continue;
     $tot[$e] += $n;
@@ -68,6 +70,12 @@ p.nota{color:var(--suave);font-size:.85rem}
 <div><b><?= $num($tot['escrita']) ?></b><span>dúvidas escritas</span></div>
 <div><b><?= $num($tot['busca']) ?></b><span>buscas na norma</span></div>
 </div>
+<h2>Instalações no celular</h2>
+<div class="tabela"><table><tr><th></th><th class="n">Android</th><th class="n">iPhone</th><th class="n">Outro</th></tr>
+<tr><td>Primeira abertura pelo ícone</td><td class="n"><?= $num($inst['app']['android']) ?></td><td class="n"><?= $num($inst['app']['iphone']) ?></td><td class="n"><?= $num($inst['app']['outro']) ?></td></tr>
+<tr><td>Instalação avisada pelo navegador</td><td class="n"><?= $num($inst['instalou']['android']) ?></td><td class="n">—</td><td class="n"><?= $num($inst['instalou']['outro']) ?></td></tr>
+</table></div>
+<p class="nota">Número aproximado. A primeira linha é a melhor medida (o iPhone não avisa a instalação). Quem apaga os dados do navegador ou reinstala conta de novo; quem instala e nunca abre não conta.</p>
 <h2>Por perfil</h2>
 <div class="tabela"><table><tr><th>Perfil</th><th class="n">Escolhido</th><th class="n">Fichas abertas</th></tr>
 <?php foreach (['basico', 'graduacao', 'pos', 'profBasico', 'profSuperior', 'gestorEscolar', 'responsavel', ''] as $p) if (isset($porPerfil[$p])): ?>

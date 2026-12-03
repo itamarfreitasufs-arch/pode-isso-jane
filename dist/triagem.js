@@ -354,6 +354,9 @@ function triar(original, selecionado, base) {
    if (apresentado?.perfil === 'docente') return {...saida, tipo: 'apresentacao', status: m.apresentacao_docente};
   }
   if (palavras.length <= 2 && presentes.has('permissao')) return {...saida, tipo: 'ruido', status: m.ruido};
+  // v5.25: queixa de nota, reprovação ou trabalho refeito sem IA no texto ("ela me deu 8, precisava de 8,5, me reprovou")
+  // não vira caso de IA nem recebe fichas: a mensagem diz o limite do app e pede que a pessoa conte se a IA entrou na história.
+  if (m.nota_sem_ia && !docentesNovos.includes(selecionado) && selecionado !== 'gestorEscolar' && (/\b(minha nota|a nota|me deu (um |uma |nota )?(\d|zero)|me deram (um |uma |nota )?(\d|zero)|tirei (um |uma )?(\d|zero)|precisava (de|tirar) (um |uma )?\d|reprov\w*|meio ponto|media final|nota (baixa|menor|caiu)|baixou (a |minha )?nota)\b/.test(texto) || presentes.has('refazer') || (temEscola && presentes.has('sancao')))) return {...saida, tipo: 'sem_ia', notaSemIA: true, status: m.nota_sem_ia, apoio: true};
   if (temEscola && selecionado) {
    const lista = parecidas(texto, [selecionado], base).slice(0, 3);
    if (lista.length) return {...saida, tipo: 'sem_ia', status: m.candidatas, candidatas: lista.map(({s}) => ({situacao: s, perfil: selecionado, complementos: []}))};
@@ -397,7 +400,8 @@ function triar(original, selecionado, base) {
  // Lista "Você quis dizer": a mais provável, a de outra parte da pergunta e as vizinhas, até três.
  // A ficha geral de declaração pontua em quase toda pergunta: só entra como vizinha quando fica perto da primeira.
  const usados = new Set(escolhidas.map(x => x.s.nucleo));
- const vizinhas = [...geral.filter(x => geral[0].pontos - x.pontos <= 10 && !usados.has(x.s.nucleo) && usados.add(x.s.nucleo)), ...parecidas(texto, perfis, base).filter(x => !(x.s.exclusoes ?? []).some(c => presentes.has(c)) && !usados.has(x.s.nucleo) && usados.add(x.s.nucleo))];
+ // v5.25: a ficha de refazer por causa do detector só entra como vizinha quando a pessoa fala em refazer.
+ const vizinhas = [...geral.filter(x => geral[0].pontos - x.pontos <= 10 && !usados.has(x.s.nucleo) && usados.add(x.s.nucleo)), ...parecidas(texto, perfis, base).filter(x => !(x.s.exclusoes ?? []).some(c => presentes.has(c)) && (x.s.id !== 'sup_refazer' || presentes.has('refazer')) && !usados.has(x.s.nucleo) && usados.add(x.s.nucleo))];
  saida.candidatas = [...escolhidas, ...vizinhas].slice(0, 3).map(montar);
  saida.tipo = saida.tipo || 'ficha';
  saida.status = (cuidado ? 'Sobre a regra de IA: ' : '') + nota + m.candidatas + (semPerfil ? m.sem_perfil : '');
@@ -432,6 +436,8 @@ async function consultarCaixa(original, selecionado) {
  if (graves.length) return {...saida, avisos: t.avisos, status: m.cuidado_depois};
  if (t.avisos.length && (!linhas.length || (t.avisos.some(a => a.nome === 'imagem_intima') && (normalizar(original).match(/[a-z0-9]+/g) ?? []).length >= 4))) return {...saida, avisos: t.avisos, status: t.avisos.some(a => a.nome === 'imagem_intima') ? m.cuidado_depois : ''};
  if (linhas.ref) return {...saida, linhas, status: linhas.nota};
+ // v5.25: queixa de nota sem IA: a caixa mostra o mesmo aviso do formulário, com as fichas.
+ if (t.notaSemIA) return {...saida, status: t.status, apoio: true};
  // Humilhação e aflição contadas em frase: o acolhimento não some porque a busca achou palavras soltas na norma.
  if (t.avisos.length && !t.avisos.some(a => a.nome === 'imagem_intima') && (normalizar(original).match(/[a-z0-9]+/g) ?? []).length >= 3) return {...saida, avisos: t.avisos, candidatas: t.tipo === 'ficha' || t.fichas.length ? (t.candidatas ?? []).map(c => ({...c, doMenu: true})) : [], status: t.fichas.length ? t.status : ''};
  if (t.tipo === 'apresentacao') return {...saida, status: t.status};

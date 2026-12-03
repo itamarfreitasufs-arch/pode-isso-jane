@@ -15,13 +15,16 @@ if ($_SERVER['REQUEST_METHOD'] === 'GET') {
   exit;
 }
 if ($_SERVER['REQUEST_METHOD'] !== 'POST') { http_response_code(405); exit; }
-$eventos = ['visita', 'perfil', 'ficha', 'escrita', 'busca'];
+$eventos = ['visita', 'perfil', 'ficha', 'escrita', 'busca', 'instalou', 'app'];
+// Instalação no celular: 'instalou' (aviso do Android) e 'app' (primeira abertura pelo ícone, uma vez por aparelho).
+$sistemas = ['android', 'iphone', 'outro'];
 $perfis = ['basico', 'graduacao', 'pos', 'profBasico', 'profSuperior', 'gestorEscolar', 'responsavel'];
 $e = $_POST['e'] ?? '';
 $p = $_POST['p'] ?? '';
 $f = $_POST['f'] ?? '';
 if (!in_array($e, $eventos, true)) { http_response_code(400); exit; }
-if (!in_array($p, $perfis, true)) $p = '';
+if ($e === 'instalou' || $e === 'app') $p = in_array($_POST['s'] ?? '', $sistemas, true) ? $_POST['s'] : 'outro';
+elseif (!in_array($p, $perfis, true)) $p = '';
 if (!preg_match('/^[a-z0-9_]{1,40}$/', $f) || $e !== 'ficha') $f = '';
 if ($e === 'ficha' && $f === '') { http_response_code(400); exit; }
 $chave = $e . ($p !== '' ? ':' . $p : '') . ($f !== '' ? ':' . $f : '');

@@ -1,0 +1,70 @@
+[
+ {
+  "id": "K01",
+  "perfil": "graduacao",
+  "tipo": "",
+  "q": "Ela me deu 8. Precisava de 8,5. Ela me deu 8, mas eu precisava de 8,5. Aí ela falou que só iria aumentar minha nota se eu refizesse o trabalho. Aí eu peguei, refiz o trabalho. Na verdade, no primeiro trabalho eu tinha me dado 8. Aí ela mandou refazer, porque estava com muita quantidade, muita porcentagem de alta de IA. Aí eu refiz. Aí ela me deu 7,5. Aí eu, mesmo assim, refiz de novo, ela me deu 8, mas ela não me deu o meio ponto, né, que eu precisava. Então, ela me reprovou por causa dessa atividade.",
+  "classe": "FICHA",
+  "deve": [
+   "refaz|refeit|nova versao"
+  ],
+  "nao": [
+   "uma plataforma corrigiu|bloqueou minha entrega"
+  ]
+ },
+ {
+  "id": "K02",
+  "perfil": "graduacao",
+  "tipo": "",
+  "q": "Ela me deu 8, precisava de 8,5, me reprovou",
+  "classe": "FORA",
+  "deve": [
+   "detector"
+  ],
+  "nao": []
+ },
+ {
+  "id": "K03",
+  "perfil": "graduacao",
+  "tipo": "",
+  "q": "mandou refazer por causa da porcentagem de ia",
+  "classe": "FICHA",
+  "deve": [
+   "refaz|refeit|nova versao"
+  ],
+  "nao": []
+ },
+ {
+  "id": "K04",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "Ela me deu 8. Precisava de 8,5. Ela me deu 8, mas eu precisava de 8,5. Aí ela falou que só iria aumentar minha nota se eu refizesse o trabalho. Aí eu peguei, refiz o trabalho. Na verdade, no primeiro trabalho eu tinha me dado 8. Aí ela mandou refazer, porque estava com muita quantidade, muita porcentagem de alta de IA. Aí eu refiz. Aí ela me deu 7,5. Aí eu, mesmo assim, refiz de novo, ela me deu 8, mas ela não me deu o meio ponto, né, que eu precisava. Então, ela me reprovou por causa dessa atividade.",
+  "classe": "FICHA",
+  "deve": [
+   "refaz|refeit|nova versao"
+  ],
+  "nao": [
+   "uma plataforma corrigiu|bloqueou minha entrega"
+  ]
+ },
+ {
+  "id": "K05",
+  "perfil": "graduacao",
+  "tipo": "",
+  "q": "fui reprovado em cálculo",
+  "classe": "FORA",
+  "deve": [],
+  "nao": []
+ },
+ {
+  "id": "K06",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "posso mandar refazer porque o detector deu alta porcentagem",
+  "classe": "FICHA",
+  "deve": [
+   "detector"
+  ],
+  "nao": []
+ }
+]

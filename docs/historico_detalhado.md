@@ -1,4 +1,4 @@
-# Histórico detalhado das versões 5.9 a 5.23
+# Histórico detalhado das versões 5.9 a 5.25
 
 Notas de trabalho escritas a cada versão, na ordem em que foram registradas. O resumo, da mais nova para a mais antiga, está em `CHANGELOG.md`. Nomes de pasta antigos: `dist_pos/` é hoje `app/`; os scripts de `publicar/` (envio ao servidor e remendos `c5xx.py`, já aplicados às fontes) não fazem parte desta distribuição, exceto `ui.cjs`, `ui2.cjs` e `todas.sh` (agora em `testes/`) e os geradores de bateria (agora em `congelado/geradores/`).
 
@@ -174,3 +174,17 @@ Itens 1 a 11 do parecer do teste com alunos de graduação (os itens 12 a 14 sã
 - Rodapé: "O Jane não usa inteligência artificial: as respostas são fichas escritas a partir da resolução."
 - Baterias de testes/todas.sh iguais à v5.22; testes/proprias.cjs 354/357 (as mesmas 3 falhas de antes).
 - Ficou de fora: "Preciso avisar se usar para corrigir ortografia?" sem a palavra IA cai em "fora"; os textos "Por quê" não foram simplificados; as fichas novas existem só no perfil de graduação.
+
+## v5.24 (27/11/2026): app instalável no celular
+PWA, sem loja: `manifest.webmanifest` (`id`, `start_url` e `scope` em `/jane/`, `standalone`, ícones 192, 512 e 512 maskable; tipo declarado no `.htaccess`), metatags de instalação no `index.html`, ícones gerados por `construir/icones_pwa.py`, `sw.js` com rede primeiro (cópia guardada só sem internet; não intercepta `.php` nem subpastas; só GET do mesmo site) e `instalar.js` (caixa "Baixe o Jane no celular" só em celular e fora do modo app; "Agora não" por 30 dias; `?instalar=1` força; link no rodapé).
+- Contador: eventos `instalou` e `app` com o sistema (android, iphone, outro); painel com a tabela "Instalações no celular", número aproximado.
+- Testes: Playwright com Pixel 7 e iPhone 14 (sem erros de instalabilidade, service worker ativo, ficha aberta sem internet); atualização online e offline; contador em PHP local. Motor e banco byte a byte iguais à v5.23; exemplos próprios 354/357.
+
+## v5.25 (27/11/2026, com acréscimos até 03/12/2026): caso do detector
+Relato real de estudante de graduação que refez o trabalho por causa da porcentagem do detector e foi reprovada por meio ponto. Três falhas achadas com o relato e corrigidas em `construir/sit_v525.py`, aplicado em build.py depois do da v5.23.
+- Ficha nova `sup_refazer` (graduação e pós, "Em parte"). `pf_detector` (professor) trata de zerar, reprovar, baixar a nota ou mandar refazer pelo número do detector: punir não pode; pedir nova versão pode, se a nota vier da leitura do trabalho.
+- Conceito `refazer` (alguém mandou refazer, não "usar IA para refazer") e `detector` ampliado para o jeito falado ("muita porcentagem de alta de IA").
+- Queixa de nota sem IA no texto: mensagem `nota_sem_ia`, sem fichas (decisão: não virar caso de IA).
+- Caixa "Consultar a norma" com `maxlength` 600 (o campo livre do formulário está oculto desde a v5.6, então o relato só entra pela caixa, que cortava em 200).
+- Baterias d24 e k06, congeladas antes: v5.24 9/24 e 1/6; v5.25 24/24 e 6/6. todas.sh idêntica; proprias 356/359.
+- Acréscimos publicados depois: botão "Voltar" (`dist/voltar.js`) e frase de apresentação no cabeçalho; em 03/12/2026, o link da resolução no rodapé passou do DOU (que levava a uma página quebrada do mecnormas) para o PDF oficial do CNE no gov.br.

@@ -1,8 +1,8 @@
 # Pode isso, Jane? | IA na educação segundo a Resolução CNE/CP nº 1/2026
 
-Aplicativo de **Itamar Freitas**, versão **5.23**, de 26 de novembro de 2026, preparado com assistência de IA.
+Aplicativo de **Itamar Freitas**, versão **5.25**, de 3 de dezembro de 2026, preparado com assistência de IA.
 
-O Jane responde a dúvidas práticas sobre o uso de inteligência artificial na escola e na universidade, com base na [Resolução CNE/CP nº 1, de 11 de novembro de 2026](https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-1-de-11-de-novembro-de-2026-744136563). A pessoa escolhe o perfil, o assunto e a situação, ou escreve a dúvida, e recebe uma ficha com o que a norma permite, exige ou proíbe, sempre com o artigo que fundamenta a resposta.
+O Jane responde a dúvidas práticas sobre o uso de inteligência artificial na escola e na universidade, com base na [Resolução CNE/CP nº 1, de 11 de novembro de 2026](https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf). A pessoa escolhe o perfil, o assunto e a situação, ou escreve a dúvida, e recebe uma ficha com o que a norma permite, exige ou proíbe, sempre com o artigo que fundamenta a resposta.
 
 **O Jane não usa IA.** Funciona por regras escritas à mão e por um banco SQLite que roda no próprio navegador (WebAssembly). Nada do que a pessoa escreve sai do aparelho.
 
@@ -12,13 +12,22 @@ Versão em uso: https://iaeduca.online/jane/
 
 Estudante (fundamental e médio, graduação, pós-graduação), professor (fundamental e médio; graduação e pós-graduação), gestor escolar e pai, mãe ou responsável. São 314 fichas no total.
 
+## Instale no celular
+
+O Jane pode ficar como um ícone na tela do celular, sem loja de aplicativos e sem custo. Abra https://iaeduca.online/jane/ e:
+
+- **Android (Chrome):** toque em "Instalar" na caixa "Baixe o Jane no celular" ou, no menu do Chrome (três pontos), em "Instalar aplicativo" ou "Adicionar à tela inicial".
+- **iPhone (Safari):** toque em Compartilhar (quadrado com seta) e depois em "Adicionar à Tela de Início".
+
+Depois de aberto uma vez com internet, o Jane funciona também sem internet, com a última versão vista.
+
 ## Experimente no seu computador
 
 1. Baixe o repositório (botão **Code → Download ZIP**) e descompacte.
 2. Abra um terminal na pasta `app/` e rode `python3 -m http.server 8000`.
 3. Acesse http://localhost:8000/ no navegador.
 
-A página precisa de um servidor local porque o navegador não carrega o banco e o WebAssembly abrindo o arquivo direto. Para hospedar, basta copiar o conteúdo de `app/` para qualquer servidor de páginas estáticas.
+A página precisa de um servidor local porque o navegador não carrega o banco e o WebAssembly abrindo o arquivo direto. Para hospedar, basta copiar o conteúdo de `app/` para qualquer servidor de páginas estáticas. Para que o app possa ser instalado no celular, o endereço precisa de HTTPS, e os caminhos `/jane/` de `manifest.webmanifest` (`id`, `start_url`, `scope` e ícones) precisam apontar para a pasta onde ele estiver.
 
 Veja [protocolo.md](protocolo.md) para o método de construção (como o app foi feito e como replicá-lo ou melhorá-lo) e [COMO_USAR.md](COMO_USAR.md) para reconstruir o banco, mudar os perfis ativos e rodar as baterias de teste.
 

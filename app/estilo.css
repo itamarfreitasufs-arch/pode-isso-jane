@@ -269,3 +269,15 @@ footer{padding-top:12px}
 .examples button.nenhuma-destas{color:var(--tinta-suave);font-style:italic}
 .examples button.nenhuma-destas::after{content:''}
 #legal-results p.nenhuma{color:var(--tinta-suave)}
+
+/* Instalar no celular */
+.instala{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;margin:14px 0 0;background:var(--papel);border:1px solid var(--linha);border-left:5px solid var(--amarelo-cartao);border-radius:10px;padding:10px 12px;font-size:.92rem;line-height:1.4}
+.instala .txt{flex:1 1 240px;min-width:0}
+.instala .ios{display:none}
+.instala.ios .ios{display:inline}
+.instala.ios .and{display:none}
+.instala .acoes{display:flex;gap:6px}
+.instala button{min-height:40px;border-radius:8px;border:0;padding:0 14px}
+.instala .go{background:var(--verde-jane);color:#fff;font-weight:700}
+.instala .no{background:transparent;color:var(--tinta-suave)}
+@media print{.instala,#instala-link{display:none!important}}

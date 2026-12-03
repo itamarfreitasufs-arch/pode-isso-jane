@@ -4,15 +4,26 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Pode isso, Jane?</title>
-<link rel="stylesheet" href="estilo.css?v=31">
+<meta name="theme-color" content="#133b32">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" type="image/png" href="icones/icone-192.png">
+<link rel="apple-touch-icon" href="icones/icone-180.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Jane">
+<link rel="stylesheet" href="estilo.css?v=32">
 <script src="sql-wasm.js" defer></script>
 <script src="motor.js?v=5.20" defer></script>
-<script src="triagem.js?v=5.20" defer></script>
+<script src="triagem.js?v=5.25" defer></script>
 <script src="app.js?v=5.23" defer></script>
+<script src="instalar.js?v=1" defer></script>
+<script src="voltar.js?v=1" defer></script>
 </head>
 <body>
-<header><p class="brand">IA na educação <span class="sep" aria-hidden="true">·</span> <span class="junto">Resolução CNE/CP nº 1/2026</span></p><h1><span class="nome">Pode isso, Jane?</span> <span class="cards" aria-hidden="true"><i class="c-verde"></i><i class="c-amarelo"></i><i class="c-vermelho"></i></span></h1></header>
+<header><p class="brand">IA na educação <span class="sep" aria-hidden="true">·</span> <span class="junto">Resolução CNE/CP nº 1/2026</span></p><h1><span class="nome">Pode isso, Jane?</span> <span class="cards" aria-hidden="true"><i class="c-verde"></i><i class="c-amarelo"></i><i class="c-vermelho"></i></span></h1>
+<p class="proposta" style="margin-top:.6rem;font-size:1rem;line-height:1.45;text-wrap:pretty">Tire dúvidas sobre o uso de IA na escola e na universidade, conforme a <span class="junto">Resolução CNE/CP nº 1/2026</span>. Escolha o seu perfil e a sua situação.</p></header>
 <main>
+<div id="instala" class="instala" role="region" aria-label="Instalar o Jane" hidden><div class="txt"><strong>Baixe o Jane no celular</strong> <span class="and">Fica um ícone na tela, sem loja de aplicativos.</span><span class="ios">No Safari, toque em Compartilhar <span aria-hidden="true">(quadrado com seta)</span> e depois em “Adicionar à Tela de Início”.</span><span class="and" id="instala-and"> No menu do Chrome (três pontos), toque em “Instalar aplicativo” ou “Adicionar à tela inicial”.</span></div><div class="acoes"><button type="button" class="go" id="instala-go" hidden>Instalar</button><button type="button" class="no" id="instala-no">Agora não</button></div></div>
 <section class="card guide inicio">
 <h2 class="sr-only">Encontre a sua situação</h2>
 <form id="question">
@@ -42,14 +53,14 @@
 <div id="results"></div>
 <section class="card guide consulta">
 <h2 class="rot">Consultar a norma</h2>
-<form id="search"><label for="query" class="sr-only">Busque na resolução por assunto, artigo ou verbete, ou escreva a sua dúvida</label><div class="search-row"><input id="query" maxlength="200" placeholder="Ex.: art. 28 ou detector"><button type="submit">Buscar</button></div></form>
+<form id="search"><label for="query" class="sr-only">Busque na resolução por assunto, artigo ou verbete, ou escreva a sua dúvida</label><div class="search-row"><input id="query" maxlength="600" placeholder="Ex.: art. 28 ou detector"><button type="submit">Buscar</button></div></form>
 <div id="legal-results" class="norma" aria-live="polite"></div>
 </section>
 </main>
 <footer>
 <p class="notice">O Jane não usa inteligência artificial: as respostas são fichas escritas a partir da resolução. É orientação informativa; vale a regra da sua instituição.</p>
 <p class="notice ajuda">Precisa de ajuda agora? <span class="junto"><a href="tel:188">CVV 188</a> (apoio emocional)</span><span class="sep" aria-hidden="true"> · </span><span class="junto"><a href="tel:100">Disque 100</a> (violência ou abuso)</span></p>
-<p class="notice"><a href="https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-1-de-11-de-novembro-de-2026-744136563">Resolução CNE/CP nº 1/2026</a><span class="sep" aria-hidden="true"> · </span><span class="junto">Realização: <a href="https://iaeduca.online/">IAEduca</a><span id="visitas" class="visitas" hidden></span></span></p>
+<p class="notice"><a href="https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf">Resolução CNE/CP nº 1/2026</a><span class="sep" aria-hidden="true"> · </span><span class="junto">Realização: <a href="https://iaeduca.online/">IAEduca</a><span id="visitas" class="visitas" hidden></span></span><span id="instala-link" hidden><span class="sep" aria-hidden="true"> · </span><a href="?instalar=1">Instalar no celular</a></span></p>
 </footer>
 </body>
 </html>

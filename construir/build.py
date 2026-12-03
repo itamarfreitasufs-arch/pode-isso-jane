@@ -20,6 +20,11 @@ base.CONCEITOS.update(sit_fa.CONCEITOS)
 import sit_v523
 base.CONCEITOS.update(sit_v523.CONCEITOS)
 for k, v in sit_v523.AMPLIA.items(): base.CONCEITOS[k] += '|' + v
+import sit_v525
+base.CONCEITOS.update(sit_v525.CONCEITOS)
+for k, v in sit_v525.AMPLIA.items(): base.CONCEITOS[k] += '|' + v
+base.MENSAGENS.update(sit_v525.MENSAGENS)
+base.ASSUNTOS = [(c, r, n + ' refazer_estudante' if c == 'acusacao' else n) for c, r, n in base.ASSUNTOS]
 base.MENSAGENS['perfil_inativo'] = sit_fa.MENSAGEM_INATIVO if 'responsavel' in ATIVOS else sit_prof.MENSAGEM_INATIVO if 'profBasico' in ATIVOS else sit_bas.MENSAGEM_INATIVO if 'basico' in ATIVOS else sit_gra.MENSAGEM_INATIVO if 'graduacao' in ATIVOS else sit_pos.MENSAGEM_INATIVO
 shutil.copyfile(orig, dest)
 db = sqlite3.connect(dest)
@@ -91,6 +96,15 @@ for id_, campos in sit_v523.AJUSTES.items():
     assert len(alvo) == 1, id_
     alvo[0].update(campos)
 for depois_de, ficha in sit_v523.NOVAS:
+    pos = [n for n, s in enumerate(sits) if s['id'] == depois_de]
+    assert len(pos) == 1, depois_de
+    sits.insert(pos[0] + 1, ficha)
+# v5.25: refazer por causa do detector.
+for id_, campos in sit_v525.AJUSTES.items():
+    alvo = [s for s in sits if s['id'] == id_]
+    assert len(alvo) == 1, id_
+    alvo[0].update(campos)
+for depois_de, ficha in sit_v525.NOVAS:
     pos = [n for n, s in enumerate(sits) if s['id'] == depois_de]
     assert len(pos) == 1, depois_de
     sits.insert(pos[0] + 1, ficha)

@@ -15,6 +15,8 @@ Arquivos: `construir/norma_origem.sqlite` e `app/norma.sqlite` (tabelas `unidade
 
 Publicada no Diário Oficial da União de 12/11/2026, edição 213-B, seção 1 Extra B, p. 7: https://www.in.gov.br/web/dou/-/resolucao-cne/cp-n-1-de-11-de-novembro-de-2026-744136563
 
+Cópia oficial no site do Conselho Nacional de Educação (MEC): https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf
+
 Atos oficiais não são objeto de proteção por direito autoral (Lei nº 9.610/1998, art. 8º, IV). O texto foi dividido em artigos, parágrafos, incisos e anexos para a busca; a divisão não altera o conteúdo. Em caso de divergência, vale o texto publicado no DOU. O hash SHA-256 do PDF usado como fonte está gravado na tabela `fonte`.
 
 ## Nomes de ferramentas e serviços
