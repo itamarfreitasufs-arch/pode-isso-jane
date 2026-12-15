@@ -2,6 +2,10 @@
 
 Resumo, da mais nova para a mais antiga. As notas completas de cada versão, com as baterias e os critérios, estão em [docs/historico_detalhado.md](docs/historico_detalhado.md).
 
+## 5.26 (rodapé)
+
+- Rodapé com link para a Portaria Capes nº 494/2026 (PDF oficial da Capes), ao lado da Resolução.
+
 ## 5.26 (15/12/2026)
 - Portaria Capes nº 494, de 10/12/2026 (DOU 14/12/2026), sobre IA na pós-graduação stricto sensu, na avaliação e no fomento da Capes. O texto entra no banco na seção `Portaria Capes 494/2026` (121 dispositivos, `construir/portaria_capes.py` e `construir/portaria_capes_494_2026.txt`), e as fichas citam seus dispositivos como `Capes, Art. 9º, § 2º`. O gerador confere as citações das duas normas separadamente ("art. N" é da resolução; "Portaria Capes 494/2026, art. N" ou "da Portaria, art. N" é da Portaria).
 - Assunto novo "Portaria da Capes (mestrado e doutorado)" com 10 fichas: IA na defesa, banca e defesa, formação em IA no programa, texto oculto e injeção de prompt, avaliador e parecerista da Capes, dados oficiais (Sucupira), relatório de bolsa e prestação de contas, hipótese e projeto, panorama da Portaria e o que o programa precisa fazer.
