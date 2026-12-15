@@ -7,7 +7,7 @@ async function banco() {
  if (!carregamento) {
   carregamento = Promise.all([
    initSqlJs({locateFile: nome => nome}),
-   fetch('norma.sqlite?v=5.14').then(r => {
+   fetch('norma.sqlite?v=5.26').then(r => {
     if (!r.ok) throw new Error('Banco indisponível.');
     return r.arrayBuffer();
    })
@@ -131,7 +131,8 @@ async function buscarNorma(busca) {
  const termos = radicais(texto, true);
  if (!termos.length) return [];
  const minimo = termos.length <= 3 ? termos.length : Math.ceil(termos.length * 0.6);
- return base.unidades.map(u => ({u, n: termos.filter(t => contem(u.normal, t)).length}))
+ // A caixa consulta a resolução; o texto da Portaria Capes aparece pelas fichas que a citam.
+ return base.unidades.filter(u => u.secao !== 'Portaria Capes 494/2026').map(u => ({u, n: termos.filter(t => contem(u.normal, t)).length}))
   .filter(x => x.n >= minimo).sort((a, b) => b.n - a.n || a.u.id - b.u.id).slice(0, 20).map(x => x.u);
 }
 // Trechos da resolução que compartilham termos raros com a pergunta (usado quando não há ficha).

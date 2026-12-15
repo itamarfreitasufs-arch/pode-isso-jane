@@ -1,0 +1,563 @@
+[
+ {
+  "id": "CP01",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso deixar o chatgpt aberto na defesa?",
+  "classe": "FICHA",
+  "deve": [
+   "formular,\\ sugerir\\ ou\\ completar\\ respostas"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_defesa"
+ },
+ {
+  "id": "CP02",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "defesa online, posso consultar IA pra responder a banca?",
+  "classe": "FICHA",
+  "deve": [
+   "formular,\\ sugerir\\ ou\\ completar\\ respostas"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_defesa"
+ },
+ {
+  "id": "CP03",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso usar IA na arguição do mestrado?",
+  "classe": "FICHA",
+  "deve": [
+   "formular,\\ sugerir\\ ou\\ completar\\ respostas"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_defesa"
+ },
+ {
+  "id": "CP04",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "minha defesa é em março de 2027, a regra da capes já vale?",
+  "classe": "FICHA",
+  "deve": [
+   "formular,\\ sugerir\\ ou\\ completar\\ respostas"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_defesa"
+ },
+ {
+  "id": "CP05",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "sou surdo e uso legenda automática, posso usar na defesa?",
+  "classe": "FICHA",
+  "deve": [
+   "formular,\\ sugerir\\ ou\\ completar\\ respostas"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_defesa"
+ },
+ {
+  "id": "CP06",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "a banca pode usar chatgpt pra fazer as perguntas da defesa?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ arguicao\\ e\\ o\\ julgamento\\ sao\\ da\\ banca"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_banca_defesa"
+ },
+ {
+  "id": "CP07",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "posso pedir pra IA dar a nota da dissertação?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ arguicao\\ e\\ o\\ julgamento\\ sao\\ da\\ banca"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_banca_defesa"
+ },
+ {
+  "id": "CP08",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "a defesa pode ser avaliada por um sistema de IA?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ arguicao\\ e\\ o\\ julgamento\\ sao\\ da\\ banca"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_banca_defesa"
+ },
+ {
+  "id": "CP09",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "sou membro de banca, posso usar IA no parecer da tese?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ arguicao\\ e\\ o\\ julgamento\\ sao\\ da\\ banca"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_banca_defesa"
+ },
+ {
+  "id": "CP10",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "o ppg é obrigado a dar aula sobre IA?",
+  "classe": "FICHA",
+  "deve": [
+   "conjunto\\ minimo\\ de\\ atividades\\ de\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_literacia"
+ },
+ {
+  "id": "CP11",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "tem que ter disciplina de inteligência artificial no mestrado?",
+  "classe": "FICHA",
+  "deve": [
+   "conjunto\\ minimo\\ de\\ atividades\\ de\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_literacia"
+ },
+ {
+  "id": "CP12",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "meu programa não ensina nada sobre IA, pode?",
+  "classe": "FICHA",
+  "deve": [
+   "conjunto\\ minimo\\ de\\ atividades\\ de\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_literacia"
+ },
+ {
+  "id": "CP13",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "literacia em IA da capes, o que é?",
+  "classe": "FICHA",
+  "deve": [
+   "conjunto\\ minimo\\ de\\ atividades\\ de\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_literacia"
+ },
+ {
+  "id": "CP14",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso colocar texto em branco no pdf mandando a IA dar nota alta?",
+  "classe": "FICHA",
+  "deve": [
+   "conteudo\\ oculto"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_oculto"
+ },
+ {
+  "id": "CP15",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "prompt injection no projeto da capes pode?",
+  "classe": "FICHA",
+  "deve": [
+   "conteudo\\ oculto"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_oculto"
+ },
+ {
+  "id": "CP16",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "escondi uma instrução pro chatgpt do avaliador na tese, dá problema?",
+  "classe": "FICHA",
+  "deve": [
+   "conteudo\\ oculto"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_oculto"
+ },
+ {
+  "id": "CP17",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "minha pesquisa é sobre injeção de prompt, posso mostrar exemplos na dissertação?",
+  "classe": "FICHA",
+  "deve": [
+   "conteudo\\ oculto"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_oculto"
+ },
+ {
+  "id": "CP18",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "sou consultor ad hoc da capes, posso usar chatgpt pra resumir a proposta?",
+  "classe": "FICHA",
+  "deve": [
+   "externa\\ a\\ infraestrutura\\ da\\ capes"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_parecerista"
+ },
+ {
+  "id": "CP19",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "posso usar IA pra escrever parecer de avaliação de programa?",
+  "classe": "FICHA",
+  "deve": [
+   "externa\\ a\\ infraestrutura\\ da\\ capes"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_parecerista"
+ },
+ {
+  "id": "CP20",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "comissão de bolsas pode jogar os projetos numa IA pra ranquear?",
+  "classe": "FICHA",
+  "deve": [
+   "externa\\ a\\ infraestrutura\\ da\\ capes"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_parecerista"
+ },
+ {
+  "id": "CP21",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "posso usar IA pra revisar o português do meu parecer pra capes?",
+  "classe": "FICHA",
+  "deve": [
+   "externa\\ a\\ infraestrutura\\ da\\ capes"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_parecerista"
+ },
+ {
+  "id": "CP22",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "avaliador da capes pode usar IA?",
+  "classe": "FICHA",
+  "deve": [
+   "externa\\ a\\ infraestrutura\\ da\\ capes"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_parecerista"
+ },
+ {
+  "id": "CP23",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "posso usar chatgpt pra escrever o relatório da sucupira?",
+  "classe": "FICHA",
+  "deve": [
+   "leia\\ e\\ valide\\ tudo\\ antes\\ de\\ enviar"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_sucupira"
+ },
+ {
+  "id": "CP24",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "coleta capes com IA pode?",
+  "classe": "FICHA",
+  "deve": [
+   "leia\\ e\\ valide\\ tudo\\ antes\\ de\\ enviar"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_sucupira"
+ },
+ {
+  "id": "CP25",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "a secretaria do ppg pode usar IA pra preencher dados dos alunos na plataforma?",
+  "classe": "FICHA",
+  "deve": [
+   "leia\\ e\\ valide\\ tudo\\ antes\\ de\\ enviar"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_sucupira"
+ },
+ {
+  "id": "CP26",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "que termo de responsabilidade é esse da capes sobre IA?",
+  "classe": "FICHA",
+  "deve": [
+   "leia\\ e\\ valide\\ tudo\\ antes\\ de\\ enviar"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_sucupira"
+ },
+ {
+  "id": "CP27",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso fazer o relatório da bolsa capes com chatgpt?",
+  "classe": "FICHA",
+  "deve": [
+   "so\\ para\\ organizar,\\ formatar"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_relatorio"
+ },
+ {
+  "id": "CP28",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "relatório parcial do doutorado sanduíche pode ter IA?",
+  "classe": "FICHA",
+  "deve": [
+   "so\\ para\\ organizar,\\ formatar"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_relatorio"
+ },
+ {
+  "id": "CP29",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "bolsista capes pode usar IA pra traduzir o relatório?",
+  "classe": "FICHA",
+  "deve": [
+   "so\\ para\\ organizar,\\ formatar"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_relatorio"
+ },
+ {
+  "id": "CP30",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "perco a bolsa se usar IA no relatório?",
+  "classe": "FICHA",
+  "deve": [
+   "so\\ para\\ organizar,\\ formatar"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_relatorio"
+ },
+ {
+  "id": "CP31",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "prestação de contas de projeto da capes com IA pode?",
+  "classe": "FICHA",
+  "deve": [
+   "so\\ para\\ organizar,\\ formatar"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_relatorio"
+ },
+ {
+  "id": "CP32",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso pedir pro chatgpt sugerir hipótese de pesquisa?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ ia\\ pode\\ sugerir"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_hipotese"
+ },
+ {
+  "id": "CP33",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "IA pode me ajudar a achar a pergunta problema do projeto de doutorado?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ ia\\ pode\\ sugerir"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_hipotese"
+ },
+ {
+  "id": "CP34",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso usar IA pra escrever a justificativa do projeto pra edital da capes?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ ia\\ pode\\ sugerir"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_hipotese"
+ },
+ {
+  "id": "CP35",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "a IA pode montar meu plano de trabalho da bolsa?",
+  "classe": "FICHA",
+  "deve": [
+   "a\\ ia\\ pode\\ sugerir"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_hipotese"
+ },
+ {
+  "id": "CP36",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "a portaria da capes sobre IA vale pra graduação?",
+  "classe": "FICHA",
+  "deve": [
+   "ela\\ vale\\ para\\ o\\ mestrado\\ e\\ o\\ doutorado"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_panorama"
+ },
+ {
+  "id": "CP37",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "o que mudou com a portaria 494 da capes?",
+  "classe": "FICHA",
+  "deve": [
+   "ela\\ vale\\ para\\ o\\ mestrado\\ e\\ o\\ doutorado"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_panorama"
+ },
+ {
+  "id": "CP38",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "faço especialização, a regra da capes de IA me atinge?",
+  "classe": "FICHA",
+  "deve": [
+   "ela\\ vale\\ para\\ o\\ mestrado\\ e\\ o\\ doutorado"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_panorama"
+ },
+ {
+  "id": "CP39",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "sou bolsista do pibid, a portaria da capes vale pra mim?",
+  "classe": "FICHA",
+  "deve": [
+   "ela\\ vale\\ para\\ o\\ mestrado\\ e\\ o\\ doutorado"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_panorama"
+ },
+ {
+  "id": "CP40",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "quando a portaria da capes de IA começa a valer?",
+  "classe": "FICHA",
+  "deve": [
+   "ela\\ vale\\ para\\ o\\ mestrado\\ e\\ o\\ doutorado"
+  ],
+  "nao": [],
+  "ficha": "pos_capes_panorama"
+ },
+ {
+  "id": "CP41",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "o que o ppg tem que mudar no regimento por causa da portaria da capes?",
+  "classe": "FICHA",
+  "deve": [
+   "o\\ programa\\ precisa\\ prever\\ a\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_coordenador"
+ },
+ {
+  "id": "CP42",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "qual o prazo pra adequar o programa à portaria 494?",
+  "classe": "FICHA",
+  "deve": [
+   "o\\ programa\\ precisa\\ prever\\ a\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_coordenador"
+ },
+ {
+  "id": "CP43",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "sou coordenador de pós, o que fazer sobre IA depois da portaria da capes?",
+  "classe": "FICHA",
+  "deve": [
+   "o\\ programa\\ precisa\\ prever\\ a\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_coordenador"
+ },
+ {
+  "id": "CP44",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "a capes vai cobrar IA na avaliação do programa?",
+  "classe": "FICHA",
+  "deve": [
+   "o\\ programa\\ precisa\\ prever\\ a\\ formacao\\ em\\ ia"
+  ],
+  "nao": [],
+  "ficha": "ps_capes_coordenador"
+ },
+ {
+  "id": "CP45",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "posso usar IA para revisar a gramática da minha dissertação?",
+  "classe": "FICHA",
+  "deve": [
+   "revis"
+  ],
+  "nao": []
+ },
+ {
+  "id": "CP46",
+  "perfil": "profSuperior",
+  "tipo": "",
+  "q": "sou parecerista de revista, posso usar IA para avaliar o manuscrito?",
+  "classe": "FICHA",
+  "deve": [
+   "manuscrito|revista|periodico"
+  ],
+  "nao": []
+ },
+ {
+  "id": "CP47",
+  "perfil": "pos",
+  "tipo": "",
+  "q": "o detector deu 60% de IA no meu artigo da disciplina, o professor pode me reprovar?",
+  "classe": "FICHA",
+  "deve": [
+   "41, x\\b"
+  ],
+  "nao": []
+ }
+]

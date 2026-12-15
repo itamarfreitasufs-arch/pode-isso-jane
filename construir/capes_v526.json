@@ -1,0 +1,840 @@
+[
+ {
+  "tipo": "ajuste",
+  "id": "pos_declarar",
+  "campos": {
+   "resposta": "Sim. No mestrado e no doutorado, a Portaria da Capes manda declarar no próprio trabalho todo uso de IA, com o sistema e a finalidade. Em artigo, declare a contribuição relevante e siga a regra da revista.",
+   "motivo": "A Portaria Capes 494/2026, art. 14, exige que o uso de sistemas de IA em dissertações, teses e demais trabalhos acadêmicos da pós-graduação stricto sensu seja declarado no próprio trabalho, com os sistemas utilizados e a finalidade. Ela não repete o filtro da resolução, cujo art. 28 exige a declaração quando a contribuição da IA for relevante e mantém a autoria e a responsabilidade integralmente com a pessoa pesquisadora (parágrafo único). A resolução não diz quem decide o que é relevante: o juízo começa com você, e na dúvida é mais seguro declarar. A instituição pode definir a forma da declaração (art. 27, § 2º), e o programa tem 180 dias, contados de 14/12/2026, para adequar suas normas (Portaria Capes 494/2026, art. 42); se ainda não definiu, declare na seção de método ou em nota. Em artigo para revista, valem o art. 28 e a política do periódico. As duas normas divergem no alcance: no mestrado e no doutorado, siga a Portaria, que é mais exigente e específica, porque cumpri-la também atende à resolução.",
+   "conferir": "Que sistemas você usou e para quê, em cada etapa? Sem a IA, esse trecho, essa análise ou esse código existiriam do mesmo jeito? O programa tem modelo ou local próprio para a declaração?",
+   "acao": "Liste cada sistema e a finalidade do uso e ponha a declaração no próprio trabalho. Para o que foi relevante, descreva também a etapa e como você verificou o resultado. Adapte o texto abaixo."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 42, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_revisao",
+  "campos": {
+   "resposta": "Sim, no mestrado e no doutorado. A Portaria da Capes manda declarar o uso de IA no próprio trabalho e não exclui revisão, formatação nem tradução. Uma linha basta.",
+   "motivo": "A Portaria Capes 494/2026, art. 14, manda declarar o uso de sistemas de IA em dissertações, teses e demais trabalhos acadêmicos, com o sistema e a finalidade, e a Portaria Capes 494/2026, art. 11, esclarece que a regra vale para todos os sistemas de IA, não só para os generativos. Pela resolução, o art. 28 vincula a declaração à relevância da contribuição, e esse juízo cabe primeiro a você. Como indício, a resolução trata revisão textual não avaliativa, tradução e formatação como aplicações de baixo risco quando a instituição as adota (art. 38, § 1º, III e IV). A instituição pode pedir declaração também nesses casos (art. 27, § 2º). Há divergência: a resolução dispensaria o que não é relevante, mas na pós-graduação stricto sensu vale a exigência mais ampla da Portaria, norma específica da Capes para esse nível, e cumpri-la não contraria a resolução.",
+   "conferir": "A IA mudou só a forma ou também argumentos, dados e conclusões? Você está em mestrado ou doutorado (stricto sensu) ou em especialização? O programa tem modelo de declaração?",
+   "acao": "Declare em uma linha, no próprio trabalho, a ferramenta e a finalidade (por exemplo, revisão gramatical ou tradução do resumo). Se a IA mexeu no conteúdo, descreva com mais detalhe."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 11, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_autoria",
+  "campos": {
+   "resposta": "Não. A IA não é autora nem responde pelo trabalho, e a Portaria da Capes proíbe expressamente dar a ela autoria ou coautoria.",
+   "motivo": "O uso de IA na pesquisa não transfere à tecnologia a autoria nem a responsabilidade pelos resultados, que permanecem integralmente com as pessoas pesquisadoras (art. 28, parágrafo único). O que a IA fez é declarado como contribuição, não como autoria (art. 28, caput). O Glossário da resolução (Anexo I, verbete 19) define autoria intelectual como atribuição a pessoa natural ou grupo de pessoas. Para quem tem bolsa ou projeto financiado pela Capes, a vedação é expressa: a Portaria Capes 494/2026, art. 30, parágrafo único, III, proíbe atribuir autoria ou coautoria a sistemas de IA, e o inciso V do mesmo parágrafo proíbe delegar à IA o núcleo do esforço intelectual do trabalho. As duas normas dizem o mesmo, e a declaração do que a IA fez vai no próprio trabalho (Portaria Capes 494/2026, art. 14)."
+  },
+  "disp_capes": [
+   "Art. 30, parágrafo único, inciso III",
+   "Art. 30, parágrafo único, inciso V",
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_inventar",
+  "campos": {
+   "resposta": "Não. Dado ou fonte inventada pela IA não é dado de pesquisa.",
+   "motivo": "A pesquisa com IA observa integridade científica e transparência metodológica (art. 28), e quem usa a ferramenta responde pela veracidade e pela consistência das informações (art. 10, § 1º). Apresentar como coletado o que a IA gerou contraria as duas regras. A Portaria Capes 494/2026, art. 31, manda verificar e validar tudo o que for produzido com auxílio de IA. Para bolsistas e projetos financiados pela Capes, a Portaria Capes 494/2026, art. 30, parágrafo único, IV, veda citações bibliográficas falsas, imprecisas ou geradas por erro da ferramenta, e o inciso II do mesmo parágrafo veda apresentar dados sintéticos ou simulações sem declaração e fundamentação metodológica explícita. Referência inexistente e dado falsificado são os exemplos de prova concreta de infração ética que a Portaria Capes 494/2026, art. 17, § 2º, menciona.",
+   "conferir": "O que no trabalho veio da IA sem fonte verificável? Alguma parte já foi entregue ou publicada? Se a pesquisa usa dados sintéticos ou simulações de propósito, isso está declarado e justificado no método?"
+  },
+  "disp_capes": [
+   "Art. 31, caput",
+   "Art. 30, parágrafo único, inciso IV",
+   "Art. 30, parágrafo único, inciso II",
+   "Art. 17, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_ordem",
+  "campos": {
+   "resposta": "Não deixe de declarar. A ordem de alguém não afasta o seu dever, que no mestrado e no doutorado agora está também na Portaria da Capes; e a ferramenta que um docente exige passa a ser responsabilidade também da instituição.",
+   "motivo": "O art. 28 exige a declaração do uso relevante e deixa a responsabilidade pelos resultados com a pessoa pesquisadora (parágrafo único): quem assina o trabalho responde por ele. Quanto à ferramenta, o Glossário da resolução (Anexo I, verbete 88) equipara ao uso institucional a recomendação ou a exigência de ferramenta externa por docente, no exercício da função e com anuência ou tolerância da instituição. Na pós-graduação stricto sensu, a Portaria Capes 494/2026, art. 14, manda declarar o uso no próprio trabalho, com o sistema e a finalidade, e não prevê dispensa por decisão do orientador.",
+   "acao": "Mostre à orientadora o art. 28, a Portaria da Capes e a regra do programa e proponha uma declaração curta. Se o impasse continuar, consulte a coordenação."
+  },
+  "disp_capes": [
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_suspeita",
+  "campos": {
+   "resposta": "Peça que indiquem o fato, a regra e a evidência. Resultado de detector serve só para triagem e não fundamenta sanção; perguntas da banca sobre o seu trabalho são legítimas.",
+   "motivo": "Detectores são admitidos apenas como elemento auxiliar de apuração (art. 40, § 1º, IX), e é vedada sanção fundada exclusivamente em seu resultado (art. 41, X). O Glossário da resolução (Anexo I, verbete 34) vai além: por causa de falsos positivos e falsos negativos, o detector não deve fundamentar sanções. Em avaliação e sanção, a dúvida se resolve pela interpretação mais protetiva (Anexo II). Você tem direito a explicação e a contestação com revisão humana (art. 40, § 2º, V e VI). A autoria e a responsabilidade continuam com você (art. 28, parágrafo único), então vale mostrar a sua contribuição. Na pós-graduação stricto sensu, a Portaria Capes 494/2026, art. 17, reduz o detector a instrumento de triagem e alerta inicial. Um processo administrativo não pode ser aberto só com base no relatório do detector (Portaria Capes 494/2026, art. 17, § 1º), a infração ética depende de revisão humana e de comprovação documental, como plágio, dado falsificado ou referência inexistente (Portaria Capes 494/2026, art. 17, § 2º), e você tem contraditório e ampla defesa (Portaria Capes 494/2026, art. 17, § 3º). Já a arguição é outra coisa: a banca deve verificar o seu domínio do problema, do método, dos resultados e das escolhas (Portaria Capes 494/2026, art. 9º, § 3º). As duas normas se somam: a Portaria protege desde a abertura do processo, e a resolução, contra a sanção.",
+   "conferir": "O que foi questionado: a autoria, a declaração ou o método? Que registros você tem das versões? Há processo formal aberto ou só uma pergunta da banca?"
+  },
+  "disp_capes": [
+   "Art. 17, caput",
+   "Art. 17, § 1º",
+   "Art. 17, § 2º",
+   "Art. 17, § 3º",
+   "Art. 9º, § 3º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_incompleta",
+  "campos": {
+   "motivo": "A declaração deve cobrir a contribuição relevante da IA para o texto, a análise ou outra etapa (art. 28). Uma contribuição da IA, por si, não significa que a autoria foi delegada: a responsabilidade intelectual é de quem seleciona, verifica e decide (art. 10, § 1º; art. 28, parágrafo único). São dois pontos diferentes, e vale respondê-los em separado. No mestrado e no doutorado, a Portaria Capes 494/2026, art. 14, pede que a declaração esteja no próprio trabalho e indique os sistemas utilizados e a finalidade de cada uso, relevante ou não.",
+   "acao": "Reúna versões e registros. Entregue uma declaração complementar pelo procedimento do programa. Peça que autoria e declaração sejam examinadas separadamente. Se o trabalho ainda não foi depositado, corrija a declaração no próprio texto."
+  },
+  "disp_capes": [
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_historico",
+  "campos": {
+   "resposta": "Depende. A resolução não trata disso diretamente. Em projetos e bolsas da Capes, a Portaria permite que a Capes ou a instituição executora peçam registros de uso, com proporcionalidade e proteção de dados.",
+   "motivo": "As políticas institucionais podem fixar critérios de transparência e formas de declaração de uso (art. 27, § 2º). A resolução também assegura a proteção dos dados pessoais de estudantes diante da IA (art. 10, § 2º). Se a exigência existe, ela precisa estar na regra do programa. O Glossário da resolução (Anexo I, verbete 87) sujeita o uso individual à declaração quando exigida e veda expor dados pessoais de terceiros, o que vale também para o histórico que você entregar. Em propostas, projetos e bolsas da Capes, a Portaria Capes 494/2026, art. 34, autoriza a Capes ou a instituição executora a pedir informações complementares e detalhamento metodológico sobre o uso de IA, inclusive registros de uso pertinentes, observadas a proporcionalidade e a proteção de dados pessoais. O pedido alcança o que é pertinente ao projeto, e não todo o seu histórico. Fora do fomento da Capes, a exigência continua dependendo da regra do programa.",
+   "conferir": "A exigência está escrita no regulamento? O histórico contém dados pessoais seus ou de terceiros? Você tem bolsa ou projeto da Capes? O pedido diz quais registros são pertinentes?",
+   "acao": "Peça a regra por escrito. Se entregar, retire dados pessoais de terceiros e entregue só o que se refere ao trabalho. Se você é bolsista, guarde desde já os registros de uso ligados ao projeto."
+  },
+  "disp_capes": [
+   "Art. 34, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_uso",
+  "campos": {
+   "resposta": "Sim, como apoio. Declare o uso no próprio trabalho e não delegue à IA o núcleo intelectual da pesquisa; dados de outras pessoas e textos alheios não entram em plataforma externa.",
+   "motivo": "Na pesquisa científica, o uso de IA deve preservar a integridade científica, a transparência metodológica e a responsabilidade intelectual, e a contribuição relevante da IA deve ser declarada (art. 28). A autoria e a responsabilidade pelos resultados permanecem com as pessoas pesquisadoras (art. 28, parágrafo único). O Glossário da resolução (Anexo I, verbete 87) sujeita o uso por conta própria às normas da instituição e veda inserir em plataformas externas dados pessoais de terceiros, produções alheias e informações institucionais sigilosas. A instituição deve ter política própria (art. 27) e tem até novembro de 2027 para adequá-la (art. 46). No mestrado e no doutorado, a Portaria Capes 494/2026, art. 14, manda declarar o uso no próprio trabalho, com o sistema e a finalidade. Para quem tem bolsa ou projeto da Capes, a Portaria Capes 494/2026, art. 29, permite a IA como apoio sob supervisão humana (revisão, tradução, planejamento, busca preliminar de referências, sugestão de hipóteses), e a Portaria Capes 494/2026, art. 30, veda o uso que substitua ou oculte a sua participação intelectual substancial. Tudo o que a IA produzir deve ser verificado por você (Portaria Capes 494/2026, art. 31). O programa tem 180 dias, contados de 14/12/2026, para se adequar (Portaria Capes 494/2026, art. 42). Onde a Portaria é mais exigente que a resolução, como na declaração, siga a Portaria: ela é a norma da Capes para a pós-graduação stricto sensu."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 29, caput",
+   "Art. 30, caput",
+   "Art. 31, caput",
+   "Art. 42, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_nao_declarei",
+  "campos": {
+   "resposta": "Dá para regularizar. Nem a resolução nem a Portaria da Capes fixam uma punição própria: a consequência, se houver, vem do regimento, do edital ou do termo da bolsa.",
+   "motivo": "O art. 28 exige declarar a contribuição relevante da IA, e a Portaria Capes 494/2026, art. 14, manda declarar no próprio trabalho o uso de IA em dissertações, teses e demais trabalhos da pós-graduação stricto sensu. A resolução não fixa sanção para o descumprimento. A Portaria remete às medidas previstas em editais, termos de outorga e regimentos, que podem incluir cancelamento de bolsa, devolução de recursos e suspensão de participação em programas da Capes, sempre com contraditório e ampla defesa (Portaria Capes 494/2026, art. 38). O Glossário da resolução (Anexo I, verbete 87) sujeita o uso individual às normas institucionais e aos deveres de integridade acadêmica e científica; a conduta e a sanção são definidas pelo regimento e pela política da instituição (art. 27). Uma sanção não pode se fundar só em detector de IA (art. 41, X), e um processo não pode ser aberto só com base nele (Portaria Capes 494/2026, art. 17, § 1º).",
+   "conferir": "A contribuição da IA foi relevante para o texto, os dados ou o código? O trabalho já foi defendido ou publicado? O regimento do programa trata de declaração de uso? Você tem bolsa da Capes? O que o edital ou o termo da bolsa dizem?"
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 38, caput",
+   "Art. 17, § 1º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_parecer_ia",
+  "campos": {
+   "motivo": "O avaliador pode usar IA como apoio preparatório, mas a nota de texto autoral exige leitura integral e apreciação direta por pessoa, com direito a revisão por avaliador humano; não valem a homologação tácita, a validação em bloco nem a mera ratificação do que o sistema sugeriu (art. 40, § 1º, X, e § 4º). Nota ou mérito atribuídos só por IA são vedados (art. 41, IX). A suspeita, sozinha, não prova que não houve leitura: o caminho é pedir esclarecimento. Na defesa de mestrado ou doutorado, a Portaria Capes 494/2026, art. 9º, § 3º, manda a banca conduzir a arguição para verificar o seu domínio do trabalho, e a Portaria Capes 494/2026, art. 9º, § 4º, impede que a defesa seja substituída por avaliação automatizada. Decisão tomada exclusivamente por IA sobre avaliação acadêmica ou certificação de etapa da formação é vedada (Portaria Capes 494/2026, art. 3º, parágrafo único)."
+  },
+  "disp_capes": [
+   "Art. 9º, § 3º",
+   "Art. 9º, § 4º",
+   "Art. 3º, parágrafo único"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_selecao",
+  "campos": {
+   "motivo": "São vedadas as decisões exclusivamente automatizadas com efeitos relevantes sobre seleção, benefícios, permanência, sanção ou desligamento (art. 41, V; art. 29, parágrafo único), e essa vedação vale desde a publicação (art. 46). Sistemas ligados a seleção, concessão de benefícios e análise disciplinar são de alto risco: a decisão fica com profissional ou instância competente, com fundamentação, registro e revisão (art. 40, § 1º, IV, e § 3º), e você tem direito a explicação e contestação (art. 40, § 2º, V e VI). O Guia de Risco (Anexo II) inclui as triagens e os ranqueamentos que condicionam de fato a decisão humana e equipara à decisão automatizada a supervisão meramente formal. Quando a bolsa ou o recurso é da Capes, a Portaria Capes 494/2026, art. 3º, parágrafo único, veda a decisão exclusivamente por IA sobre a concessão de fomento; a Portaria Capes 494/2026, art. 19, reserva a avaliadores e colegiados humanos os pareceres e as decisões de aprovação, indeferimento ou classificação de bolsas e veda usar IA para escrever o parecer ou fundamentar a decisão; e a Portaria Capes 494/2026, art. 35, exige que a concessão de recursos públicos seja motivada por análise crítica humana. As duas normas apontam na mesma direção; para bolsas da Capes, a Portaria é a mais específica."
+  },
+  "disp_capes": [
+   "Art. 3º, parágrafo único",
+   "Art. 19, caput",
+   "Art. 35, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_fomento",
+  "campos": {
+   "resposta": "Depende da agência. A Capes agora tem regra própria: aceita a IA como apoio no projeto, exige declaração e, no relatório, só admite organização, formatação, revisão linguística e tradução.",
+   "motivo": "A resolução se dirige aos sistemas de ensino e às instituições educacionais (art. 1º) e não alcança as agências de fomento, que têm regras próprias. A da Capes é a Portaria 494/2026. No projeto e na pesquisa, a IA pode apoiar, sob supervisão humana (Portaria Capes 494/2026, art. 29), mas não pode substituir a sua participação intelectual substancial, redigir sozinha seções substantivas, figurar como autora nem trazer citação falsa (Portaria Capes 494/2026, art. 30). Os formulários de proposta e de relatório terão campo obrigatório de declaração de uso (Portaria Capes 494/2026, art. 32), e nos relatórios e prestações de contas o uso fica restrito a organização, formatação, revisão linguística e tradução (Portaria Capes 494/2026, art. 33). Para editais e bolsas em curso, a aplicação depende de ato complementar da Capes (Portaria Capes 494/2026, art. 40). Outras agências seguem as próprias normas. O que a resolução exige de você na pesquisa continua valendo: declarar a contribuição relevante da IA e responder pelo conteúdo (art. 28).",
+   "conferir": "A agência é a Capes ou outra? O edital ou o manual falam de IA? O que a IA fez no projeto ou no relatório?",
+   "acao": "Leia o edital e o manual da agência. Na Capes, declare o uso no formulário, confira tudo o que a IA produziu e escreva você mesmo a análise do relatório. Na dúvida, consulte a agência por escrito."
+  },
+  "disp_capes": [
+   "Art. 29, caput",
+   "Art. 30, caput",
+   "Art. 32, caput",
+   "Art. 33, caput",
+   "Art. 40, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_panorama",
+  "campos": {
+   "resposta": "Ela não proíbe a IA na pós: manda a instituição ter política, exige declarar o uso relevante na pesquisa e fixa o que não vai para plataforma externa. No mestrado e no doutorado, a Portaria da Capes acrescenta regras sobre declaração, defesa, formação e bolsas.",
+   "motivo": "Três regras alcançam você diretamente. A instituição deve estabelecer política própria de IA para ensino, pesquisa e gestão (art. 27), em até doze meses (art. 46). Na pesquisa, a contribuição relevante da IA deve ser declarada, e a autoria e a responsabilidade são suas (art. 28). No uso por conta própria, não entram em plataformas externas dados pessoais de terceiros, produções alheias nem informações sigilosas (Glossário, Anexo I, verbete 87). Valem desde já as vedações do art. 41, como nota de texto autoral dada só por IA e sanção fundada só em detector. No mestrado e no doutorado, soma-se a Portaria Capes 494/2026, em vigor desde 14/12/2026: declaração de todo uso de IA no próprio trabalho (Portaria Capes 494/2026, art. 14), defesa oral sem IA para responder à banca (Portaria Capes 494/2026, art. 9º, § 2º), oferta de formação em IA pelo programa (Portaria Capes 494/2026, art. 7º) e regras próprias para bolsistas e projetos da Capes."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 9º, § 2º",
+   "Art. 7º, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_prazo",
+  "campos": {
+   "resposta": "A instituição tem até novembro de 2027 para a política geral, e o programa de mestrado ou doutorado tem até junho de 2027 para se adequar à Portaria da Capes. Até lá, valem as regras que o programa já tem, as vedações do art. 41 e o que as duas normas pedem de quem pesquisa.",
+   "motivo": "As instituições de educação superior devem estabelecer políticas próprias de IA (art. 27) e têm doze meses, contados da publicação, para adequar políticas, práticas e contratos; as vedações do art. 41 se aplicam de imediato (art. 46). A resolução está em vigor desde a publicação (art. 47), e o que ela pede de quem pesquisa não depende da política: declarar a contribuição relevante da IA (art. 28) e responder pelo conteúdo (art. 10, § 1º). Ela não diz, com todas as letras, se esses deveres individuais também esperam os doze meses; o caminho seguro é cumpri-los desde já. Na pós-graduação stricto sensu há um prazo mais curto: instituições e programas têm 180 dias, contados de 14/12/2026, para se adequar ao capítulo da Portaria da Capes sobre formação, defesa e declaração (Portaria Capes 494/2026, art. 42), e os programas devem ajustar regimentos e normas internas quanto à defesa (Portaria Capes 494/2026, art. 10). A Portaria já está em vigor (Portaria Capes 494/2026, art. 43), e o dever de declarar o uso no próprio trabalho (Portaria Capes 494/2026, art. 14) não foi adiado para os autores: cumpra desde já."
+  },
+  "disp_capes": [
+   "Art. 42, caput",
+   "Art. 10, caput",
+   "Art. 43, caput",
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_prova",
+  "campos": {
+   "motivo": "A resolução deixa às instituições de educação superior definir as regras de uso de IA no ensino e na pesquisa (art. 27) e não trata de provas e exames específicos. O que ela fixa é que você responde pelo que apresenta e que a autoria deve corresponder à sua contribuição (art. 10, § 1º). Se a prova for monitorada por IA, valem os limites do monitoramento em avaliações (art. 40, § 1º, II). No texto de qualificação, que é parte da pesquisa, a contribuição relevante da IA deve ser declarada (art. 28). A regra da Portaria da Capes que veda usar IA para responder à banca vale para a defesa oral do trabalho de conclusão (Portaria Capes 494/2026, art. 9º, § 2º); ela não menciona prova de seleção, proficiência nem exame de qualificação, que continuam com o edital e o regulamento."
+  },
+  "disp_capes": [
+   "Art. 9º, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "sup_assistiva",
+  "campos": {
+   "motivo": "Transcrição, legendagem, leitura de tela, ampliação de texto e conversão de formato são aplicações de baixo risco, desde que não gerem inferências sensíveis nem decisões sobre o estudante (art. 38, § 1º, V). As restrições ligadas à perfilização não afastam as tecnologias assistivas e os recursos destinados à acessibilidade (art. 36, § 3º). A forma de uso nas avaliações é combinada com a instituição. Recursos com personalização ou tratamento sistemático de informações passam ao risco moderado, o que aumenta os deveres da instituição, não os seus (art. 39, § 1º, VII). Na defesa de mestrado ou doutorado, em que o uso de IA para responder à banca é vedado, a Portaria Capes 494/2026, art. 9º, § 2º, ressalva os recursos de acessibilidade e a tecnologia assistiva de pessoas com deficiência, quando necessários à participação plena, justificados e de acordo com as normas internas do programa.",
+   "acao": "Procure o setor de acessibilidade ou a coordenação do curso e registre o recurso que você usa, inclusive para as avaliações. Se for defender dissertação ou tese, comunique o recurso à coordenação e à banca com antecedência, por escrito."
+  },
+  "disp_capes": [
+   "Art. 9º, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_camera",
+  "campos": {
+   "motivo": "Sistemas de monitoramento em avaliações são de alto risco e exigem transparência, supervisão humana, possibilidade de contestação e a alternativa menos invasiva disponível (art. 40, § 1º, II, e § 2º). O Guia de Risco (Anexo II) limita esse monitoramento a verificações pontuais, com alternativa não biométrica assegurada, e põe no risco excessivo o monitoramento invasivo, com devassa do ambiente íntimo. A vigilância biométrica contínua, o monitoramento permanente e o reconhecimento de emoções são vedados (art. 41, II e VI). Punir automaticamente pelo que o sistema marcou, sem que uma pessoa examine o caso, é decisão exclusivamente automatizada, também vedada (art. 41, V). A Portaria Capes 494/2026, art. 9º, § 2º, veda que você use IA para responder à banca na defesa, presencial ou híbrida, mas não autoriza vigilância: o meio que ela indica para verificar a autoria é a arguição (Portaria Capes 494/2026, art. 9º, § 3º). Os limites da resolução ao monitoramento continuam valendo na defesa."
+  },
+  "disp_capes": [
+   "Art. 9º, § 2º",
+   "Art. 9º, § 3º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "sup_sancao",
+  "campos": {
+   "motivo": "A resolução veda sanção acadêmica ou disciplinar fundada exclusivamente em detector de IA (art. 41, X), e o Glossário (Anexo I, verbete 34) diz que o detector não deve fundamentar sanções. São vedadas também as decisões exclusivamente automatizadas sobre desligamento ou sanção (art. 41, V). Decisões relevantes exigem responsável humano, fundamentação, registro e possibilidade de revisão (art. 40, § 3º). A conduta proibida em si é definida pela política da instituição (art. 27). No mestrado e no doutorado, a Portaria Capes 494/2026, art. 17, trata o detector só como triagem, impede abrir processo com base exclusiva nele e exige revisão humana e prova documental para caracterizar infração ética. As consequências por descumprir a Portaria vêm de editais, termos de bolsa e regimentos, com contraditório e ampla defesa (Portaria Capes 494/2026, art. 38)."
+  },
+  "disp_capes": [
+   "Art. 17, caput",
+   "Art. 17, § 1º",
+   "Art. 17, § 2º",
+   "Art. 38, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "sup_retroativo",
+  "campos": {
+   "motivo": "A resolução entrou em vigor na data da publicação (art. 47) e não menciona efeito sobre trabalhos anteriores. A integridade científica e a transparência sobre contribuição relevante da IA, que ela afirma para a pesquisa (art. 28), já eram exigidas por muitas revistas e programas antes dela. As instituições têm doze meses, contados da publicação, para adequar políticas e práticas (art. 46). A Portaria da Capes também vale só a partir da publicação, em 14/12/2026 (Portaria Capes 494/2026, art. 43), e não trata de trabalhos já concluídos. Para dissertações e teses ainda não depositadas, a declaração no próprio trabalho já é exigida (Portaria Capes 494/2026, art. 14)."
+  },
+  "disp_capes": [
+   "Art. 43, caput",
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "sup_percentual",
+  "campos": {
+   "resposta": "Nenhum: nem a resolução nem a Portaria da Capes fixam percentual. O critério é a contribuição: o que a IA fez, se foi declarado e quem responde pelo conteúdo.",
+   "motivo": "Na pesquisa, o uso deve ser declarado sempre que a contribuição da IA for relevante, e a autoria e a responsabilidade permanecem com as pessoas pesquisadoras (art. 28). A autoria deve ser compatível com a contribuição humana efetiva (art. 10, § 1º). Limites e formas de declaração podem ser definidos pela política de cada instituição (art. 27, § 2º). Percentual apontado por detector não é medida de autoria nem base para sanção (art. 41, X). A Portaria da Capes também não fixa percentual: no mestrado e no doutorado, ela manda declarar o uso no próprio trabalho (Portaria Capes 494/2026, art. 14) e trata o detector só como triagem e alerta inicial (Portaria Capes 494/2026, art. 17)."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 17, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_disc_declarar",
+  "campos": {
+   "resposta": "Sim, no mestrado e no doutorado: a Portaria da Capes manda declarar o uso de IA também nos demais trabalhos acadêmicos, no próprio trabalho. Na especialização, vale a regra do professor e da instituição.",
+   "motivo": "A declaração obrigatória do art. 28 é a da pesquisa científica. Para atividades de ensino, as instituições podem definir formas de declaração (art. 27, § 2º), e a resolução pede transparência quanto ao uso (art. 10, § 1º). Na pós-graduação stricto sensu, porém, a Portaria Capes 494/2026, art. 14, manda declarar no próprio trabalho o uso de IA em dissertações, teses e demais trabalhos acadêmicos, com o sistema e a finalidade, expressão que, na leitura mais segura, inclui os trabalhos de disciplina. A Portaria não alcança a especialização (lato sensu). No mestrado e no doutorado, siga a Portaria, que é mais exigente e específica; cumpri-la também atende à resolução.",
+   "conferir": "Você está em mestrado ou doutorado, ou em especialização? O plano de ensino pede que o uso seja informado? O texto vai ser aproveitado na dissertação ou na tese?",
+   "acao": "Informe no próprio trabalho, em uma ou duas linhas, a ferramenta e a finalidade, e guarde a versão anterior."
+  },
+  "disp_capes": [
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pos_disciplina",
+  "campos": {
+   "motivo": "Na educação superior, a IA pode ser objeto de estudo e recurso de apoio ao ensino, de forma planejada (art. 25), e cabe à instituição definir a política de uso (art. 27). A resolução não decide o que cada disciplina admite. Quem apresenta o trabalho responde pelo conteúdo, e a autoria deve corresponder à contribuição humana efetiva (art. 10, § 1º). Se o trabalho for aproveitado na pesquisa, vale a declaração do art. 28. No mestrado e no doutorado, o uso admitido deve ser declarado no próprio trabalho, com a ferramenta e a finalidade (Portaria Capes 494/2026, art. 14)."
+  },
+  "disp_capes": [
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ori_parecerista",
+  "campos": {
+   "motivo": "A resolução vale para sistemas de ensino e instituições educacionais (art. 1º); revistas têm regras próprias, e muitas proíbem enviar manuscritos sob avaliação a ferramentas de IA, por sigilo. O princípio que a resolução afirma para a pesquisa serve de guia: a responsabilidade pelo conteúdo é de quem assina e a IA não a assume (art. 28, parágrafo único). O Glossário da resolução (Anexo I, verbete 87) veda inserir produções alheias em plataformas externas quando o uso se dá em contexto acadêmico; o texto não diz se a avaliação para uma revista entra nesse contexto, mas a cautela é a mesma. Se o parecer for para a Capes (avaliação de programas, propostas, projetos ou bolsas), a regra é outra e mais dura: a Portaria Capes 494/2026, art. 18, veda submeter documentos sob avaliação a IA externa à infraestrutura da Capes, e a Portaria Capes 494/2026, art. 19, veda usar IA para escrever o parecer."
+  },
+  "disp_capes": [
+   "Art. 18, caput",
+   "Art. 19, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_tcc",
+  "campos": {
+   "resposta": "Sim, como apoio, se a política do curso ou do programa admitir e se ele declarar o uso. No mestrado e no doutorado, a declaração vai no próprio trabalho. A autoria e a responsabilidade pelo texto são dele.",
+   "motivo": "Na pesquisa, o uso de IA observa a integridade científica e a transparência metodológica e deve ser declarado sempre que a contribuição for relevante para a elaboração de textos, a análise de dados ou a revisão bibliográfica (art. 28). A IA não assume a autoria nem a responsabilidade pelos resultados (art. 28, parágrafo único). O estudante responde pela veracidade do que entrega (art. 10, § 1º). Os limites e as formas de declaração podem estar na política da instituição (art. 27, § 2º). Na dissertação e na tese, a Portaria Capes 494/2026, art. 14, manda declarar o uso de IA no próprio trabalho, com o sistema e a finalidade, e a Portaria Capes 494/2026, art. 9º, § 3º, orienta a banca a verificar na arguição o domínio do estudante sobre o problema, o método, os resultados e as escolhas. Se o orientando tem bolsa ou projeto da Capes, vale ainda a Portaria Capes 494/2026, art. 30, que veda a redação automatizada de seções substantivas sem participação intelectual substancial e a delegação do núcleo intelectual do trabalho. A Portaria não se aplica ao TCC de graduação, que segue a resolução e a regra do curso.",
+   "acao": "Combine no início da orientação o que pode ser feito com IA e como declarar, peça versões intermediárias e confira as referências. Na pós-graduação, prepare o orientando para sustentar oralmente cada escolha do trabalho."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 9º, § 3º",
+   "Art. 30, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_banca",
+  "campos": {
+   "resposta": "Em parte. Como apoio à sua leitura, sim, com cuidado: a avaliação exige a sua leitura integral, a arguição é sua e o texto do aluno não deve ir para qualquer ferramenta.",
+   "motivo": "A avaliação e a orientação ficam sujeitas à supervisão e à validação humanas (art. 14, § 1º). Para produções autorais, a pré-análise por IA é só etapa preparatória, com leitura integral e apreciação direta pelo avaliador, vedada a mera ratificação do que o sistema sugeriu (art. 40, § 4º, II). O Glossário da resolução (Anexo I, verbete 87) veda inserir produções alheias em plataformas externas, e conteúdos de estudantes não podem servir ao treinamento de modelos de terceiros sem autorização específica (art. 15). Na defesa de mestrado ou doutorado, a Portaria Capes 494/2026, art. 9º, § 3º, atribui à banca conduzir a arguição para verificar o domínio do candidato, e a Portaria Capes 494/2026, art. 9º, § 4º, impede trocar a defesa por avaliação automatizada. A vedação de submeter documentos a IA externa à infraestrutura da Capes (Portaria Capes 494/2026, art. 18) trata de processos de avaliação e fomento da Capes e não menciona bancas de defesa; para elas, a regra de sigilo é a da resolução."
+  },
+  "disp_capes": [
+   "Art. 9º, § 3º",
+   "Art. 9º, § 4º",
+   "Art. 18, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_coautora",
+  "campos": {
+   "resposta": "Não. A IA não é autora, e a responsabilidade pelo trabalho é de quem pesquisa.",
+   "motivo": "O uso de IA não transfere à tecnologia a autoria nem a responsabilidade pelos resultados, que permanecem integralmente com as pessoas pesquisadoras (art. 28, parágrafo único). O que a resolução pede é a declaração do uso, sempre que a contribuição da IA for relevante (art. 28). Em bolsas e projetos financiados pela Capes, a Portaria Capes 494/2026, art. 30, parágrafo único, III, veda expressamente atribuir autoria ou coautoria a sistemas de IA. Na dissertação e na tese, o que a IA fez é declarado no próprio trabalho (Portaria Capes 494/2026, art. 14)."
+  },
+  "disp_capes": [
+   "Art. 30, parágrafo único, inciso III",
+   "Art. 14, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pf_detector",
+  "campos": {
+   "motivo": "A resolução veda a aplicação de sanção acadêmica ou disciplinar fundada exclusivamente em resultado de ferramenta automatizada de detecção (art. 41, X). O detector é admitido exclusivamente como elemento auxiliar de análise (art. 40, § 1º, IX). Definir um corte (por exemplo, 50%) que leva automaticamente a zero ou a reprovação também esbarra na vedação de decisões exclusivamente automatizadas sobre sanção (art. 41, V). Pedir uma nova versão não é vedado, mas a nota dela precisa vir da leitura integral do trabalho (art. 40, § 4º, II), e não do novo número do detector. A resolução não fixa percentual aceitável de IA. Na pós-graduação stricto sensu, a Portaria Capes 494/2026, art. 17, vai na mesma linha: o detector serve só para triagem e alerta inicial, não basta para abrir processo e não dispensa revisão humana e prova documental."
+  },
+  "disp_capes": [
+   "Art. 17, caput",
+   "Art. 17, § 1º",
+   "Art. 17, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pf_suspeita",
+  "campos": {
+   "motivo": "A resolução veda a sanção acadêmica ou disciplinar fundada exclusivamente em resultado de detector (art. 41, X) e admite o detector apenas como elemento auxiliar de análise (art. 40, § 1º, IX). Uma mudança de estilo ou um texto \"bom demais\" merecem exame, mas não mostram como o trabalho foi feito. Qualquer sanção fica sob a responsabilidade de um profissional ou de uma instância competente, com fundamentação, registro e possibilidade de revisão (art. 40, § 3º). O estudante, por sua vez, responde pelo conteúdo que entrega e deve ser transparente quanto ao uso (art. 10, § 1º). No mestrado e no doutorado, a Portaria Capes 494/2026, art. 17, § 2º, exige revisão humana e comprovação documental para caracterizar infração ética, com contraditório e ampla defesa (Portaria Capes 494/2026, art. 17, § 3º), e a arguição na defesa é o momento próprio para verificar o domínio do estudante sobre o trabalho (Portaria Capes 494/2026, art. 9º, § 3º)."
+  },
+  "disp_capes": [
+   "Art. 17, § 2º",
+   "Art. 17, § 3º",
+   "Art. 9º, § 3º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pf_inventou",
+  "campos": {
+   "motivo": "A interação com a IA não transfere à tecnologia a responsabilidade pelo conteúdo: cabe ao estudante verificar as informações e responder por sua veracidade (art. 10, § 1º). Ferramentas de IA generativa podem inventar fontes. Na educação básica, a escola deve ensinar a verificar fontes e a validar informações (art. 20, VI); na pesquisa e nos trabalhos acadêmicos do ensino superior, valem a integridade científica e a transparência metodológica (art. 28). A consequência não está na resolução: vem da regra da atividade e das normas da instituição. Na pós-graduação stricto sensu, a Portaria Capes 494/2026, art. 31, manda verificar e validar tudo o que for produzido com IA; para bolsistas e projetos da Capes, citações falsas ou geradas por erro da ferramenta são vedadas (Portaria Capes 494/2026, art. 30, parágrafo único, IV), e a referência inexistente é um dos exemplos de prova concreta de infração ética (Portaria Capes 494/2026, art. 17, § 2º)."
+  },
+  "disp_capes": [
+   "Art. 31, caput",
+   "Art. 30, parágrafo único, inciso IV",
+   "Art. 17, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_pesquisa",
+  "campos": {
+   "motivo": "Na pesquisa científica, o uso de IA observa a integridade científica, a transparência metodológica e a responsabilidade intelectual, e deve ser declarado sempre que a contribuição for relevante para a elaboração de textos, a análise de dados, a revisão bibliográfica, a programação ou outras etapas (art. 28). A IA não assume a autoria nem a responsabilidade pelos resultados (art. 28, parágrafo único), e quem pesquisa responde pela veracidade do que publica (art. 10, § 1º). Revistas e agências de fomento têm regras próprias, que podem ser mais exigentes. Se a pesquisa tem fomento da Capes, vale também a Portaria 494/2026: a IA é admitida como apoio, sob supervisão humana (Portaria Capes 494/2026, art. 29), tudo o que ela produzir deve ser verificado (Portaria Capes 494/2026, art. 31), os formulários de proposta e de relatório terão campo obrigatório de declaração de uso (Portaria Capes 494/2026, art. 32) e, nos relatórios, o uso fica restrito a organização, formatação, revisão linguística e tradução (Portaria Capes 494/2026, art. 33).",
+   "conferir": "Em que etapas a IA entrou? A revista ou a agência tem política sobre IA? Os dados enviados à ferramenta eram sigilosos ou identificavam pessoas? A pesquisa tem bolsa ou projeto da Capes?"
+  },
+  "disp_capes": [
+   "Art. 29, caput",
+   "Art. 31, caput",
+   "Art. 32, caput",
+   "Art. 33, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_parecerista",
+  "campos": {
+   "motivo": "A resolução vale para sistemas de ensino e instituições educacionais (art. 1º); as revistas têm regras próprias, e muitas proíbem enviar manuscritos em avaliação a ferramentas de IA, por sigilo. O princípio que a resolução afirma para a pesquisa serve de guia: a responsabilidade pelo conteúdo é de quem assina, e a IA não a assume (art. 28, parágrafo único). O Glossário da resolução (Anexo I, verbete 87) veda inserir produções alheias em plataformas externas quando o uso se dá em contexto acadêmico. Se o parecer for para a Capes (avaliação de programas, propostas, projetos ou bolsas), a regra é outra e mais dura: a Portaria Capes 494/2026, art. 18, veda submeter documentos sob avaliação a IA externa à infraestrutura da Capes, e a Portaria Capes 494/2026, art. 19, veda usar IA para escrever o parecer."
+  },
+  "disp_capes": [
+   "Art. 18, caput",
+   "Art. 19, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_panorama",
+  "campos": {
+   "motivo": "A IA pode ser objeto de estudo e recurso de apoio ao ensino, à pesquisa e à extensão (art. 25). Cada instituição define políticas e diretrizes de uso, que podem prever formas de declaração (art. 27). Na pesquisa, a contribuição relevante da IA é declarada, e a autoria e a responsabilidade ficam com as pessoas (art. 28). A IA não substitui o professor (art. 14); a correção de produções autorais exige a sua leitura (art. 40, § 4º); a sanção baseada só em detector, a leitura de emoções e a decisão exclusivamente automatizada são vedadas (art. 41). Formação e suporte são dever da instituição (art. 11). Na pós-graduação stricto sensu, soma-se a Portaria Capes 494/2026, em vigor desde 14/12/2026: declaração do uso no próprio trabalho (Portaria Capes 494/2026, art. 14), defesa oral com arguição voltada ao domínio do candidato e sem IA para responder (Portaria Capes 494/2026, art. 9º), oferta de formação em IA pelo programa (Portaria Capes 494/2026, art. 7º) e regras próprias para quem avalia para a Capes (Portaria Capes 494/2026, art. 18) ou preenche dados oficiais (Portaria Capes 494/2026, art. 22)."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 9º, caput",
+   "Art. 7º, caput",
+   "Art. 18, caput",
+   "Art. 22, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pf_prazo",
+  "campos": {
+   "resposta": "Até novembro de 2027: doze meses a partir da publicação. As vedações do art. 41 valem desde já. Programas de mestrado e doutorado têm, além disso, até junho de 2027 para cumprir a Portaria da Capes.",
+   "motivo": "A resolução dá doze meses, contados da publicação (12/11/2026), para adequar políticas, práticas, governança e contratos, sem prejuízo da aplicação imediata das vedações do art. 41 (art. 46). Ela está em vigor desde a publicação (art. 47). Para a pós-graduação stricto sensu há um prazo mais curto: instituições e programas têm 180 dias, contados de 14/12/2026, para se adequar ao capítulo da Portaria da Capes sobre formação em IA, defesa oral e declaração de uso (Portaria Capes 494/2026, art. 42), o que leva a junho de 2027."
+  },
+  "disp_capes": [
+   "Art. 42, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pf_formacao",
+  "campos": {
+   "motivo": "A resolução prevê programas permanentes de formação e atualização dos profissionais, com temas como elaboração de comandos, curadoria crítica de conteúdos gerados, avaliação mediada por tecnologia, proteção de dados e integridade acadêmica (art. 11). A atuação docente deve ter condições institucionais adequadas, com formação, suporte técnico e tempo de trabalho (art. 4º, § 3º). Nas instituições com mestrado ou doutorado, a Portaria Capes 494/2026, art. 7º, § 2º, reforça o dever: elas devem promover formação continuada em literacia em IA para docentes e pesquisadores."
+  },
+  "disp_capes": [
+   "Art. 7º, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "pf_decisao",
+  "campos": {
+   "motivo": "A IA pode ser usada na gestão acadêmica e escolar, preservada a supervisão humana e assegurada a revisão das decisões, e são vedadas as decisões exclusivamente automatizadas com impacto relevante sobre direitos ou trajetórias dos estudantes (art. 29). Sistemas ligados a seleção, certificação, concessão de benefícios, permanência ou análise disciplinar são de alto risco (art. 40, § 1º, IV), e essas decisões ficam sob a responsabilidade de um profissional ou de uma instância competente, com fundamentação, registro e possibilidade de revisão (art. 40, § 3º). A decisão exclusivamente automatizada sobre promoção, retenção, seleção, benefício, desligamento ou sanção está entre as práticas vedadas (art. 41, V). Quando o recurso é da Capes, a Portaria Capes 494/2026, art. 3º, parágrafo único, veda a decisão exclusivamente por IA sobre concessão de fomento, e a Portaria Capes 494/2026, art. 19, reserva a pessoas e colegiados as decisões de aprovação, indeferimento ou classificação de bolsas, vedado o uso de IA para escrever o parecer ou fundamentar a decisão."
+  },
+  "disp_capes": [
+   "Art. 3º, parágrafo único",
+   "Art. 19, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_assistiva",
+  "campos": {
+   "motivo": "Transcrição, legendagem, leitura de tela, ampliação de texto e conversão de formato são tratadas como aplicações de baixo risco, desde que não gerem inferências sensíveis nem decisões sobre o estudante (art. 38, § 1º, V). As restrições à perfilização não afastam as tecnologias assistivas (art. 36, § 3º), e a promoção da acessibilidade é um dos critérios para a adoção de IA (art. 6º, X). Na defesa de mestrado ou doutorado, a vedação de usar IA para responder à banca ressalva os recursos de acessibilidade e a tecnologia assistiva de pessoas com deficiência, quando necessários, justificados e conforme as normas internas do programa (Portaria Capes 494/2026, art. 9º, § 2º).",
+   "acao": "Combine o recurso com o estudante e com o setor de acessibilidade e garanta-o também nas avaliações. Na pós-graduação, registre o recurso antes da defesa e avise a banca."
+  },
+  "disp_capes": [
+   "Art. 9º, § 2º"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_curriculo",
+  "campos": {
+   "resposta": "Depende do nível. Na graduação, a resolução não exige disciplina específica: pede que o curso desenvolva o uso crítico, ético e responsável da IA, do modo definido no projeto pedagógico. No mestrado e no doutorado, a Portaria da Capes exige a oferta de um conjunto mínimo de atividades de formação em IA, que não precisa ser disciplina.",
+   "motivo": "Na educação superior, a IA pode ser integrada à formação como objeto de estudo e como recurso de apoio, respeitadas as especificidades dos cursos, as Diretrizes Curriculares Nacionais e os projetos pedagógicos (art. 25). A formação deve desenvolver competências como compreender os fundamentos, os limites e os riscos da IA e distinguir apoio tecnológico de produção intelectual própria (art. 30). Nas licenciaturas, a exigência é mais explícita (art. 26). Nos programas de mestrado e doutorado, a Portaria Capes 494/2026, art. 7º, manda assegurar aos pós-graduandos um conjunto mínimo de atividades de literacia em IA, com sete conteúdos (funcionamento e limites, vieses, integridade e declaração de uso, proteção de dados, checagem de fontes, implicações éticas e normas aplicáveis). A forma é livre, podendo ser disciplina, módulo, curso curto ou atividade equivalente, desde que prevista no regimento ou no projeto pedagógico (Portaria Capes 494/2026, art. 7º, § 1º), e o prazo é de 180 dias, contados de 14/12/2026 (Portaria Capes 494/2026, art. 42)."
+  },
+  "disp_capes": [
+   "Art. 7º, caput",
+   "Art. 7º, § 1º",
+   "Art. 42, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_percentual",
+  "campos": {
+   "motivo": "A autoria deve ser compatível com a contribuição humana efetiva (art. 10, § 1º). Na pesquisa, o uso é declarado sempre que a contribuição da IA for relevante, e a autoria e a responsabilidade permanecem com as pessoas (art. 28). Limites e formas de declaração podem ser definidos pela política de cada instituição (art. 27, § 2º). Percentual apontado por detector não é medida de autoria nem base para sanção (art. 41, X). A Portaria da Capes também não fixa percentual: na pós-graduação stricto sensu, ela manda declarar o uso no próprio trabalho (Portaria Capes 494/2026, art. 14) e trata o detector só como triagem (Portaria Capes 494/2026, art. 17). Ela não se aplica ao TCC de graduação."
+  },
+  "disp_capes": [
+   "Art. 14, caput",
+   "Art. 17, caput"
+  ]
+ },
+ {
+  "tipo": "ajuste",
+  "id": "ps_orient_resp",
+  "campos": {
+   "motivo": "O uso de IA não transfere à tecnologia a autoria nem a responsabilidade pelos resultados, que permanecem com as pessoas pesquisadoras (art. 28, parágrafo único), e quem seleciona e apresenta o conteúdo responde por sua veracidade (art. 10, § 1º). A resolução não reparte a responsabilidade entre orientador e orientando: isso está nas normas do programa e na política da instituição (art. 27). Se você também assina o texto, responde por ele como os demais autores. A Portaria Capes 494/2026, art. 3º, I, mantém a responsabilidade técnica, ética e jurídica com os pesquisadores e também não a reparte entre orientador e orientando; o que ela pede da orientação aparece na defesa, em que a banca verifica o domínio do candidato (Portaria Capes 494/2026, art. 9º, § 3º)."
+  },
+  "disp_capes": [
+   "Art. 3º, caput, inciso I",
+   "Art. 9º, § 3º"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "pos_capes_defesa",
+  "perfis": [
+   "pos"
+  ],
+  "assunto": "usar",
+  "sinal": "vermelho",
+  "tema": "IA durante a defesa",
+  "pergunta": "Posso usar IA durante a defesa da dissertação ou da tese, para me ajudar a responder à banca?",
+  "resposta": "Não. Na apresentação e na arguição, você não pode usar IA para formular, sugerir ou completar respostas. A exceção é o recurso de acessibilidade de pessoa com deficiência, justificado.",
+  "motivo": "A Portaria Capes 494/2026, art. 9º, § 2º, veda ao pós-graduando usar sistemas de IA para formular, sugerir ou complementar respostas e argumentos durante a apresentação e a arguição, seja a defesa presencial ou híbrida. A defesa é interação direta e em tempo real com a banca (Portaria Capes 494/2026, art. 9º), que deve verificar o seu domínio do problema, do método, dos resultados e das escolhas (Portaria Capes 494/2026, art. 9º, § 3º). Ficam ressalvados os recursos de acessibilidade e a tecnologia assistiva de pessoas com deficiência, quando necessários, justificados e conforme as normas do programa; a resolução também os protege, como aplicações de baixo risco (art. 38, § 1º, V) que as restrições não afastam (art. 36, § 3º). A vedação alcança o momento da defesa: preparar slides ou ensaiar com IA antes não está proibido por esse dispositivo, mas confira o que o programa diz. Há uma regra de transição: a seção sobre a defesa não se aplica a quem defender em até 180 dias contados de 14/12/2026 (Portaria Capes 494/2026, art. 41). Isso não cria direito de usar IA na arguição, porque continuam valendo o regimento do programa e a autoridade da banca. A resolução não trata da defesa; aqui vale a Portaria, norma específica da Capes para o mestrado e o doutorado.",
+  "conferir": "A sua defesa acontece antes ou depois de meados de junho de 2027? O regimento do programa já trata de IA na defesa? Você usa algum recurso de acessibilidade que precise ser registrado antes?",
+  "acao": "Vá para a defesa sem assistente de IA aberto, nem no computador nem no celular. Se usa tecnologia assistiva, comunique a coordenação e a banca por escrito, com antecedência. Prepare-se para explicar com as suas palavras cada escolha do trabalho.",
+  "disp_res": [
+   "Art. 38, § 1º, inciso V",
+   "Art. 36, § 3º"
+  ],
+  "disp_capes": [
+   "Art. 9º, caput",
+   "Art. 9º, § 2º",
+   "Art. 9º, § 3º",
+   "Art. 41, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "posso deixar o chatgpt aberto na defesa?",
+   "defesa online, posso consultar IA pra responder a banca?",
+   "posso usar IA na arguição do mestrado?",
+   "minha defesa é em março de 2027, a regra da capes já vale?",
+   "sou surdo e uso legenda automática, posso usar na defesa?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "ps_capes_banca_defesa",
+  "perfis": [
+   "profSuperior"
+  ],
+  "assunto": "nota",
+  "sinal": "amarelo",
+  "tema": "Banca: IA na arguição e no julgamento",
+  "pergunta": "Sou da banca de mestrado ou doutorado. Posso usar IA para arguir o candidato ou para avaliar a defesa?",
+  "resposta": "Em parte. A IA pode ajudar você a se preparar, mas a arguição e o julgamento são da banca: a defesa não pode ser substituída nem decidida por sistema.",
+  "motivo": "A Portaria Capes 494/2026, art. 9º, § 3º, manda a banca conduzir a arguição para verificar o domínio do pós-graduando sobre o problema, a metodologia, os resultados e as escolhas intelectuais, em interação direta e em tempo real (Portaria Capes 494/2026, art. 9º). A defesa oral não pode ser substituída por mecanismos de avaliação automatizada (Portaria Capes 494/2026, art. 9º, § 4º), e é vedada a decisão tomada exclusivamente por IA sobre avaliação acadêmica ou certificação de etapa da formação (Portaria Capes 494/2026, art. 3º, parágrafo único). A resolução vai no mesmo sentido: a avaliação fica sob supervisão e validação humanas (art. 14, § 1º), a pré-análise por IA de produção autoral é só etapa preparatória, com leitura integral pelo avaliador (art. 40, § 4º, II), e nota ou mérito atribuídos só por IA são vedados (art. 41, IX). Sobre o sigilo, o Glossário da resolução (Anexo I, verbete 87) veda inserir produções alheias em plataformas externas. A Portaria não restringe o uso de IA pela banca na preparação, e a vedação de IA externa à Capes (Portaria Capes 494/2026, art. 18) trata de processos da Capes, não de bancas de defesa. As normas não divergem: a Portaria cuida do rito da defesa, e a resolução, da avaliação e do sigilo.",
+  "conferir": "Você leu o trabalho por inteiro? As perguntas nasceram da sua leitura? A ferramenta que você pensa em usar é contratada pela instituição, ou o autor autorizou o envio? O parecer e a ata expressam o juízo da banca?",
+  "acao": "Leia o trabalho, formule as perguntas com o seu juízo e, na arguição, peça ao candidato que explique escolhas e resultados. Não envie o texto a ferramenta aberta. Redija o parecer e decida com os colegas da banca.",
+  "disp_res": [
+   "Art. 14, § 1º",
+   "Art. 40, § 4º, inciso II",
+   "Art. 41, caput, inciso IX",
+   "Anexo I Item 87"
+  ],
+  "disp_capes": [
+   "Art. 9º, caput",
+   "Art. 9º, § 3º",
+   "Art. 9º, § 4º",
+   "Art. 3º, parágrafo único",
+   "Art. 18, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "a banca pode usar chatgpt pra fazer as perguntas da defesa?",
+   "posso pedir pra IA dar a nota da dissertação?",
+   "a defesa pode ser avaliada por um sistema de IA?",
+   "sou membro de banca, posso usar IA no parecer da tese?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "pos_capes_literacia",
+  "perfis": [
+   "pos"
+  ],
+  "assunto": "usar",
+  "sinal": "verde",
+  "tema": "Formação em IA no programa",
+  "pergunta": "Meu programa de mestrado ou doutorado tem de oferecer formação sobre IA?",
+  "resposta": "Sim. A Portaria da Capes obriga os programas a oferecer um conjunto mínimo de atividades de formação em IA, até junho de 2027.",
+  "motivo": "A Portaria Capes 494/2026, art. 7º, manda os programas de pós-graduação stricto sensu assegurar aos pós-graduandos um conjunto mínimo de atividades de literacia em IA, com sete conteúdos: funcionamento e limites dos sistemas, vieses e erros, integridade científica e declaração de uso, proteção de dados e propriedade intelectual, checagem de fontes, implicações éticas e normas aplicáveis. Pode ser disciplina, módulo, curso de curta duração ou atividade equivalente, a critério do programa, e precisa estar no regimento ou no projeto pedagógico (Portaria Capes 494/2026, art. 7º, § 1º). O prazo de adequação é de 180 dias, contados de 14/12/2026 (Portaria Capes 494/2026, art. 42), e o programa registra o que fez no relatório de avaliação (Portaria Capes 494/2026, art. 13). A Portaria obriga o programa a ofertar; ela não diz que a participação do estudante é obrigatória nem fixa carga horária. A resolução já pedia que a educação superior desenvolvesse competências para o uso crítico da IA (art. 30), sem fixar forma. Não há conflito: na pós-graduação stricto sensu, a Portaria detalha o que a resolução deixou aberto.",
+  "conferir": "O regimento ou o projeto pedagógico do programa já preveem essa formação? Ela vai ser disciplina, módulo ou curso curto? Vai ser obrigatória para os estudantes?",
+  "acao": "Pergunte à coordenação como e quando a formação será oferecida. Se nada estiver previsto, leve o assunto ao colegiado pela representação discente, citando a Portaria Capes 494/2026, art. 7º.",
+  "disp_res": [
+   "Art. 30, caput"
+  ],
+  "disp_capes": [
+   "Art. 7º, caput",
+   "Art. 7º, § 1º",
+   "Art. 42, caput",
+   "Art. 13, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "o ppg é obrigado a dar aula sobre IA?",
+   "tem que ter disciplina de inteligência artificial no mestrado?",
+   "meu programa não ensina nada sobre IA, pode?",
+   "literacia em IA da capes, o que é?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "pos_capes_oculto",
+  "perfis": [
+   "pos",
+   "profSuperior"
+  ],
+  "assunto": "autoria",
+  "sinal": "vermelho",
+  "tema": "Texto oculto e injeção de prompt",
+  "pergunta": "Posso esconder no trabalho ou no projeto um texto ou uma instrução invisível para influenciar a IA de quem vai avaliar?",
+  "resposta": "Não. Inserir conteúdo oculto ou instrução para manipular sistemas de avaliação é vedado. Só é permitido mencionar a técnica de forma visível, quando ela for o objeto do trabalho.",
+  "motivo": "A Portaria Capes 494/2026, art. 15, veda inserir em projetos, fichas, pareceres, relatórios, dissertações, teses, anexos ou metadados conteúdo oculto ou instruções destinadas a manipular sistemas automatizados da Capes ou das instituições, para alterar notas ou pareceres, ignorar critérios, determinar aprovação ou obter informações restritas. Conteúdo oculto é o texto, a instrução ou o código que um leitor humano não percebe em leitura comum, como letra da cor do fundo, fonte minúscula, camadas ou metadados (Portaria Capes 494/2026, art. 4º, VIII). A exceção é a menção visível e identificada a técnicas de injeção de prompt, quando forem objeto legítimo do trabalho, como em pesquisa de segurança da informação (Portaria Capes 494/2026, art. 15, parágrafo único). A Capes e as instituições devem ter meios de identificar esse conteúdo (Portaria Capes 494/2026, art. 16), e o descumprimento sujeita às medidas de editais, termos e regimentos (Portaria Capes 494/2026, art. 38). A resolução não tem regra específica sobre isso, mas a prática fere a honestidade acadêmica que ela exige (art. 10). O alvo da vedação é a manipulação: texto alternativo de imagem para leitor de tela e metadados comuns do arquivo não têm essa finalidade, embora a redação da Portaria não faça essa distinção de forma expressa. Como só a Portaria trata do assunto, é ela que vale.",
+  "conferir": "O texto está visível para qualquer leitor? Ele tem a finalidade de influenciar um sistema de avaliação? Se o seu tema é segurança de IA, os exemplos de injeção de prompt estão identificados como exemplos?",
+  "acao": "Não insira nada oculto. Se já inseriu, retire antes de depositar ou submeter. Se pesquisa o tema, mostre os exemplos de forma visível e explique no método por que estão ali.",
+  "disp_res": [
+   "Art. 10, caput"
+  ],
+  "disp_capes": [
+   "Art. 15, caput",
+   "Art. 15, parágrafo único",
+   "Art. 4º, caput, inciso VIII",
+   "Art. 16, caput",
+   "Art. 38, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "posso colocar texto em branco no pdf mandando a IA dar nota alta?",
+   "prompt injection no projeto da capes pode?",
+   "escondi uma instrução pro chatgpt do avaliador na tese, dá problema?",
+   "minha pesquisa é sobre injeção de prompt, posso mostrar exemplos na dissertação?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "ps_capes_parecerista",
+  "perfis": [
+   "profSuperior"
+  ],
+  "assunto": "pesquisa",
+  "sinal": "vermelho",
+  "tema": "Parecer e avaliação para a Capes",
+  "pergunta": "Sou avaliador, consultor ou parecerista da Capes. Posso colar o projeto ou a ficha no ChatGPT, ou usar IA para escrever o parecer?",
+  "resposta": "Não. Documento sob avaliação não pode ir para IA externa à infraestrutura da Capes, e o texto do parecer e a fundamentação da decisão têm de ser seus.",
+  "motivo": "A Portaria Capes 494/2026, art. 18, veda a avaliadores ad hoc, pareceristas, consultores, membros de comissões de área e colegiados inserir projetos, planos de trabalho, fichas, pareceres, dados pessoais de terceiros ou qualquer documento sob avaliação em sistemas de IA externos à infraestrutura da Capes. A violação é tratada como quebra de confidencialidade e descumprimento do código de conduta (Portaria Capes 494/2026, art. 18, § 2º). A Capes pode indicar, em cada processo ou edital, os sistemas que disponibiliza e as condições de uso (Portaria Capes 494/2026, art. 18, § 1º). Além disso, a emissão de pareceres, notas e decisões é atribuição exclusiva e indelegável do avaliador ou do colegiado, sendo vedado usar IA para elaborar o texto do parecer ou para fundamentar a decisão (Portaria Capes 494/2026, art. 19). O texto não abre exceção para revisão de redação ou tradução do parecer; na dúvida, pergunte à Capes. A regra alcança também comissões que classificam candidatos a bolsas da Capes dentro das instituições. A resolução não rege os processos da Capes (art. 1º), mas seu Glossário (Anexo I, verbete 87) já vedava inserir produções alheias em plataformas externas. Aqui vale a Portaria, que é a norma da Capes para os seus avaliadores.",
+  "conferir": "O processo é da Capes (avaliação de programas, propostas, projetos, bolsas ou prestação de contas)? A Capes indicou alguma ferramenta para esse processo? O documento contém dados pessoais?",
+  "acao": "Não envie nada a ferramenta externa. Leia os documentos, escreva o parecer com as suas palavras e fundamente a decisão no que está no processo. Se a Capes indicar um sistema próprio, use-o só nas condições informadas.",
+  "disp_res": [
+   "Art. 1, caput",
+   "Anexo I Item 87"
+  ],
+  "disp_capes": [
+   "Art. 18, caput",
+   "Art. 18, § 1º",
+   "Art. 18, § 2º",
+   "Art. 19, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "sou consultor ad hoc da capes, posso usar chatgpt pra resumir a proposta?",
+   "posso usar IA pra escrever parecer de avaliação de programa?",
+   "comissão de bolsas pode jogar os projetos numa IA pra ranquear?",
+   "posso usar IA pra revisar o português do meu parecer pra capes?",
+   "avaliador da capes pode usar IA?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "ps_capes_sucupira",
+  "perfis": [
+   "profSuperior"
+  ],
+  "assunto": "gestao",
+  "sinal": "amarelo",
+  "tema": "Dados oficiais prestados à Capes",
+  "pergunta": "Sou coordenador de programa. Posso usar IA para preencher a Plataforma Sucupira ou outras informações oficiais enviadas à Capes?",
+  "resposta": "Em parte. Pode usar IA como apoio, desde que você leia e valide tudo antes de enviar. Não pode usar ferramenta externa à Capes quando houver dados pessoais ou restritos.",
+  "motivo": "A Portaria Capes 494/2026, art. 22, proíbe submeter à Capes informação gerada com apoio de IA sem leitura integral e validação crítica do responsável, e a Portaria Capes 494/2026, art. 28, repete a vedação para as informações de responsabilidade do coordenador. A responsabilidade pela exatidão, pela veracidade e pela adequação do que é declarado continua integralmente com o coordenador ou com a instituição (Portaria Capes 494/2026, art. 21). Coordenadores e secretarias assinarão termo de responsabilidade em que se comprometem a não usar ferramentas de IA externas à infraestrutura da Capes quando houver dados pessoais ou restritos, e esse termo fundamentará eventual responsabilização (Portaria Capes 494/2026, art. 23). O modelo do termo ainda depende de norma complementar (Portaria Capes 494/2026, art. 39). Como as informações sobre docentes e discentes quase sempre trazem dados pessoais, a margem para ferramenta externa é pequena. A resolução admite a IA na gestão acadêmica com supervisão humana (art. 29), e seu Glossário (Anexo I, verbete 87) veda pôr dados pessoais de terceiros e informações sigilosas em plataformas externas. As normas convergem; para dados enviados à Capes, a Portaria é a regra específica.",
+  "conferir": "O que você vai colar na ferramenta traz nome, CPF, bolsa, produção ou outro dado de docente ou discente? A ferramenta é externa à Capes? Você leu por inteiro o texto que a IA ajudou a escrever? Os números batem com os registros do programa?",
+  "acao": "Use IA externa só em texto sem dados pessoais ou restritos, como um rascunho descritivo que você depois reescreve e confere. Leia tudo antes de enviar e guarde a conferência. Assine o termo quando a Capes o publicar e oriente a secretaria do programa.",
+  "disp_res": [
+   "Art. 29, caput",
+   "Anexo I Item 87"
+  ],
+  "disp_capes": [
+   "Art. 21, caput",
+   "Art. 22, caput",
+   "Art. 23, caput",
+   "Art. 23, parágrafo único",
+   "Art. 28, caput",
+   "Art. 39, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "posso usar chatgpt pra escrever o relatório da sucupira?",
+   "coleta capes com IA pode?",
+   "a secretaria do ppg pode usar IA pra preencher dados dos alunos na plataforma?",
+   "que termo de responsabilidade é esse da capes sobre IA?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "pos_capes_relatorio",
+  "perfis": [
+   "pos"
+  ],
+  "assunto": "pesquisa",
+  "sinal": "amarelo",
+  "tema": "Relatório de bolsa e prestação de contas",
+  "pergunta": "Sou bolsista da Capes. Posso usar IA no relatório da bolsa ou na prestação de contas?",
+  "resposta": "Em parte. Só para organizar, formatar, revisar a língua e traduzir o que você mesmo produziu, e declarando o uso. A análise e o conteúdo têm de ser seus.",
+  "motivo": "A Portaria Capes 494/2026, art. 33, restringe o uso de IA em relatórios técnicos, parciais e finais e em prestações de contas à organização, à formatação, à revisão linguística e à tradução de informações e análises produzidas pelo responsável. Os relatórios de bolsistas devem demonstrar o desenvolvimento de competências analíticas individuais, vedada a substituição do aprendizado por automatizações (Portaria Capes 494/2026, art. 33, parágrafo único). Os formulários de relatório terão campo obrigatório de declaração de uso, com as plataformas, as finalidades e o atestado de revisão humana integral (Portaria Capes 494/2026, art. 32); o modelo ainda será definido pela Capes. A Capes ou a instituição podem pedir detalhes e registros de uso (Portaria Capes 494/2026, art. 34), e o descumprimento pode levar às medidas do edital e do termo, como cancelamento da bolsa e devolução de recursos, com contraditório (Portaria Capes 494/2026, art. 38). Para bolsas em curso, a aplicação depende de ato complementar da Capes (Portaria Capes 494/2026, art. 40); o caminho seguro é cumprir desde já. Há divergência de grau: a resolução admite a IA na pesquisa com declaração do uso relevante (art. 28), e a Portaria é mais restritiva no relatório. No relatório de bolsa da Capes vale a Portaria, porque é a regra de quem concede a bolsa.",
+  "conferir": "A IA só mexeu na forma ou escreveu a análise? O formulário do relatório já traz o campo de declaração? O seu edital ou termo de bolsa falam de IA? Você guardou os registros de uso?",
+  "acao": "Escreva você a descrição das atividades, os resultados e a análise. Use IA apenas para organizar, formatar, revisar e traduzir, releia tudo e declare o uso no campo próprio ou, se ele ainda não existir, no corpo do relatório.",
+  "disp_res": [
+   "Art. 28, caput"
+  ],
+  "disp_capes": [
+   "Art. 33, caput",
+   "Art. 33, parágrafo único",
+   "Art. 32, caput",
+   "Art. 34, caput",
+   "Art. 38, caput",
+   "Art. 40, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "posso fazer o relatório da bolsa capes com chatgpt?",
+   "relatório parcial do doutorado sanduíche pode ter IA?",
+   "bolsista capes pode usar IA pra traduzir o relatório?",
+   "perco a bolsa se usar IA no relatório?",
+   "prestação de contas de projeto da capes com IA pode?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "pos_capes_hipotese",
+  "perfis": [
+   "pos"
+  ],
+  "assunto": "pesquisa",
+  "sinal": "amarelo",
+  "tema": "Hipóteses e projeto para a Capes",
+  "pergunta": "Posso usar IA para sugerir a hipótese, a pergunta de pesquisa ou o plano de trabalho do projeto que vou submeter à Capes?",
+  "resposta": "Em parte. A IA pode sugerir, a partir do que você fornece; quem concebe, escolhe e redige a hipótese e as seções centrais do projeto é você.",
+  "motivo": "A Portaria Capes 494/2026, art. 29, parágrafo único, V, inclui entre os usos permitidos a sugestão de hipóteses, perguntas-problema, delimitações e planos de trabalho, a partir de insumos do proponente e sem delegar à IA o esforço intelectual da concepção. Do outro lado, a Portaria Capes 494/2026, art. 30, parágrafo único, I, veda a redação automatizada de seções substantivas do projeto, como hipóteses, metodologia inédita, fundamentação teórica ou justificativa, sem participação intelectual substancial do proponente, e o inciso V do mesmo parágrafo veda delegar à IA o núcleo do esforço intelectual. Participação intelectual substancial é a concepção, a formulação de hipóteses, o desenho metodológico, a análise, a interpretação e as conclusões, de autoria do pesquisador (Portaria Capes 494/2026, art. 4º, VII). A fronteira é fina e a Portaria não dá um teste; um bom critério prático é conseguir explicar de onde veio a hipótese e por que você a escolheu. O uso é declarado no formulário da proposta (Portaria Capes 494/2026, art. 32). Essas regras estão no capítulo de propostas, projetos e bolsas da Capes; fora do fomento, servem de referência, e valem a regra do programa e a resolução, que exige declarar a contribuição relevante (art. 28) e responder pelo conteúdo (art. 10, § 1º). As normas não se contradizem: a Portaria detalha, para o fomento da Capes, o limite que a resolução deixa à integridade científica.",
+  "conferir": "A ideia central partiu de você ou da ferramenta? Você consegue justificar a hipótese com a literatura que leu? As seções de hipótese, método e fundamentação foram redigidas por você? O uso está declarado?",
+  "acao": "Use a IA para testar e ampliar ideias suas, não para recebê-las prontas. Escreva você as seções centrais, confira cada referência e declare o que a IA fez e em que etapa.",
+  "disp_res": [
+   "Art. 28, caput",
+   "Art. 10, § 1º"
+  ],
+  "disp_capes": [
+   "Art. 29, parágrafo único, inciso V",
+   "Art. 30, parágrafo único, inciso I",
+   "Art. 30, parágrafo único, inciso V",
+   "Art. 4º, caput, inciso VII",
+   "Art. 32, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "posso pedir pro chatgpt sugerir hipótese de pesquisa?",
+   "IA pode me ajudar a achar a pergunta problema do projeto de doutorado?",
+   "posso usar IA pra escrever a justificativa do projeto pra edital da capes?",
+   "a IA pode montar meu plano de trabalho da bolsa?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "pos_capes_panorama",
+  "perfis": [
+   "pos",
+   "profSuperior",
+   "graduacao"
+  ],
+  "assunto": "resolucao",
+  "sinal": "amarelo",
+  "tema": "A Portaria da Capes sobre IA",
+  "pergunta": "O que a Portaria da Capes sobre IA mudou? Ela vale para mim?",
+  "resposta": "Depende de onde você está. Ela vale para o mestrado e o doutorado, para a avaliação feita pela Capes e para bolsas e projetos da Capes. Não vale para a graduação nem para a especialização, salvo se houver bolsa ou projeto da Capes.",
+  "motivo": "A Portaria Capes 494/2026, art. 1º, estabelece normas para o uso de IA na pós-graduação stricto sensu, nos processos de avaliação e nos programas e projetos fomentados pela Capes, e está em vigor desde 14/12/2026 (Portaria Capes 494/2026, art. 43). Para o estudante de mestrado e doutorado, mudam quatro coisas: declarar no próprio trabalho todo uso de IA, com o sistema e a finalidade (Portaria Capes 494/2026, art. 14); não usar IA para responder à banca na defesa, salvo recurso de acessibilidade (Portaria Capes 494/2026, art. 9º, § 2º); receber do programa formação mínima em IA (Portaria Capes 494/2026, art. 7º); e não inserir conteúdo oculto para manipular sistemas (Portaria Capes 494/2026, art. 15). Para bolsistas e proponentes, há usos permitidos (Portaria Capes 494/2026, art. 29), usos vedados (da Portaria, art. 30) e relatórios com uso restrito de IA (da Portaria, art. 33). Para avaliadores da Capes, há regras de sigilo (Portaria Capes 494/2026, art. 18) e de autoria humana do parecer (da Portaria, art. 19). Prazos: instituições e programas têm 180 dias para se adequar (Portaria Capes 494/2026, art. 42), e a regra da defesa não se aplica a quem defender nesse período (Portaria Capes 494/2026, art. 41), isto é, até junho de 2027. A resolução continua valendo para todos os níveis (art. 1º): cada instituição define a sua política (art. 27), em até doze meses (art. 46). Quando as duas tratam do mesmo ponto no mestrado e no doutorado, siga a mais exigente, que em geral é a Portaria; na graduação e na especialização, valem só a resolução e a regra da instituição.",
+  "conferir": "Você está na graduação, na especialização, no mestrado ou no doutorado? Tem bolsa ou projeto da Capes, inclusive bolsa de programa de formação de professores na graduação? Atua como avaliador ou coordenador?",
+  "acao": "Se você está no mestrado ou no doutorado, comece pela declaração de uso e pela regra da defesa. Se tem bolsa da Capes, veja também a ficha sobre relatórios. Nos demais casos, siga a resolução e a política da sua instituição.",
+  "disp_res": [
+   "Art. 1, caput",
+   "Art. 27, caput",
+   "Art. 46, caput"
+  ],
+  "disp_capes": [
+   "Art. 1º, caput",
+   "Art. 43, caput",
+   "Art. 14, caput",
+   "Art. 9º, § 2º",
+   "Art. 7º, caput",
+   "Art. 15, caput",
+   "Art. 29, caput",
+   "Art. 30, caput",
+   "Art. 33, caput",
+   "Art. 18, caput",
+   "Art. 19, caput",
+   "Art. 42, caput",
+   "Art. 41, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "a portaria da capes sobre IA vale pra graduação?",
+   "o que mudou com a portaria 494 da capes?",
+   "faço especialização, a regra da capes de IA me atinge?",
+   "sou bolsista do pibid, a portaria da capes vale pra mim?",
+   "quando a portaria da capes de IA começa a valer?"
+  ]
+ },
+ {
+  "tipo": "nova",
+  "id": "ps_capes_coordenador",
+  "perfis": [
+   "profSuperior"
+  ],
+  "assunto": "gestao",
+  "sinal": "amarelo",
+  "tema": "O que o programa precisa fazer",
+  "pergunta": "A Portaria da Capes obriga o meu programa de pós-graduação a mudar alguma coisa? Até quando?",
+  "resposta": "Sim. Até junho de 2027, o programa precisa prever a formação em IA, ajustar as regras da defesa e organizar o acompanhamento do uso de IA; depois, registra tudo no relatório de avaliação.",
+  "motivo": "Instituições e programas têm 180 dias, contados de 14/12/2026, para se adequar ao capítulo sobre a pós-graduação (Portaria Capes 494/2026, art. 42). O programa deve assegurar um conjunto mínimo de atividades de literacia em IA, previsto no regimento ou no projeto pedagógico (Portaria Capes 494/2026, art. 7º); adequar regimentos e normas internas às regras da defesa oral (Portaria Capes 494/2026, art. 10), inclusive o procedimento para recursos de acessibilidade (da Portaria, art. 9º, § 2º); acompanhar os efeitos da IA sobre as habilidades dos estudantes e as práticas de orientação e avaliação (Portaria Capes 494/2026, art. 6º); rever periodicamente as normas internas (Portaria Capes 494/2026, art. 12); exigir a declaração de uso nos trabalhos (Portaria Capes 494/2026, art. 14); e registrar ações e resultados no relatório da Avaliação de Permanência (Portaria Capes 494/2026, art. 13). A instituição deve ainda ter meios de identificar conteúdo oculto (Portaria Capes 494/2026, art. 16). A resolução dá doze meses, até novembro de 2027, para a política institucional de IA (art. 46), incorporada a regimentos e regulamentos (art. 27, § 1º). Os prazos divergem: o da Portaria vence antes e vale para o que ela exige do programa; o ideal é aprovar essas regras já como parte da política que a instituição concluirá no prazo da resolução.",
+  "conferir": "O regimento trata da defesa e da declaração de uso? Há atividade de formação em IA prevista? Existe procedimento para registrar recurso de acessibilidade na defesa? A instituição já está escrevendo a política geral de IA?",
+  "acao": "Leve ao colegiado uma proposta de alteração do regimento com três pontos: formação em IA, defesa oral e declaração de uso. Combine o texto com a comissão que escreve a política da instituição e guarde os registros para o relatório de avaliação.",
+  "disp_res": [
+   "Art. 46, caput",
+   "Art. 27, § 1º"
+  ],
+  "disp_capes": [
+   "Art. 42, caput",
+   "Art. 7º, caput",
+   "Art. 7º, § 1º",
+   "Art. 10, caput",
+   "Art. 9º, § 2º",
+   "Art. 6º, caput",
+   "Art. 12, caput",
+   "Art. 13, caput",
+   "Art. 14, caput",
+   "Art. 16, caput"
+  ],
+  "exemplos_de_pergunta": [
+   "o que o ppg tem que mudar no regimento por causa da portaria da capes?",
+   "qual o prazo pra adequar o programa à portaria 494?",
+   "sou coordenador de pós, o que fazer sobre IA depois da portaria da capes?",
+   "a capes vai cobrar IA na avaliação do programa?"
+  ]
+ }
+]

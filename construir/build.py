@@ -24,13 +24,19 @@ import sit_v525
 base.CONCEITOS.update(sit_v525.CONCEITOS)
 for k, v in sit_v525.AMPLIA.items(): base.CONCEITOS[k] += '|' + v
 base.MENSAGENS.update(sit_v525.MENSAGENS)
+import sit_v526, portaria_capes
+base.CONCEITOS.update(sit_v526.CONCEITOS)
+base.PAPEIS.insert(0, sit_v526.PAPEL_ANTES)
 base.ASSUNTOS = [(c, r, n + ' refazer_estudante' if c == 'acusacao' else n) for c, r, n in base.ASSUNTOS]
+# v5.26: assunto próprio para as fichas da Portaria Capes nº 494/2026, antes de "Sobre a resolução".
+base.ASSUNTOS.insert(len(base.ASSUNTOS) - 1, sit_v526.ASSUNTO + (sit_v526.NUCLEOS_CAPES,))
 base.MENSAGENS['perfil_inativo'] = sit_fa.MENSAGEM_INATIVO if 'responsavel' in ATIVOS else sit_prof.MENSAGEM_INATIVO if 'profBasico' in ATIVOS else sit_bas.MENSAGEM_INATIVO if 'basico' in ATIVOS else sit_gra.MENSAGEM_INATIVO if 'graduacao' in ATIVOS else sit_pos.MENSAGEM_INATIVO
 shutil.copyfile(orig, dest)
 db = sqlite3.connect(dest)
 # Anexos: o quadro de risco vinha como texto de PDF em colunas e dois títulos vinham colados.
 import anexos
 anexos.corrigir(db)
+portaria_capes.inserir(db)
 db.executescript('''
 DROP TABLE IF EXISTS assunto; DROP TABLE IF EXISTS conceito; DROP TABLE IF EXISTS situacao; DROP TABLE IF EXISTS situacao_perfil;
 DROP TABLE IF EXISTS situacao_dispositivo; DROP TABLE IF EXISTS complemento; DROP TABLE IF EXISTS portao;
@@ -108,6 +114,12 @@ for depois_de, ficha in sit_v525.NOVAS:
     pos = [n for n, s in enumerate(sits) if s['id'] == depois_de]
     assert len(pos) == 1, depois_de
     sits.insert(pos[0] + 1, ficha)
+# v5.26: Portaria Capes nº 494/2026: ajustes (textos e dispositivos da Portaria) e fichas novas.
+for id_, (campos, capes) in sit_v526.AJUSTES.items():
+    alvo = [s for s in sits if s['id'] == id_]
+    assert len(alvo) == 1, id_
+    alvo[0].update(campos); alvo[0]['disp'] = list(alvo[0]['disp']) + capes
+sits.extend(sit_v526.NOVAS)
 # a ficha das vírgulas abre a lista de "Avisar ou declarar o uso"
 _rev = [s for s in sits if s['id'] == 'gr_revisao'][0]; sits.remove(_rev)
 sits.insert([n for n, s in enumerate(sits) if s['id'] == 'gr_disc_declarar'][0], _rev)
@@ -119,6 +131,7 @@ def unidade(loc):
     if m: return ('Anexo I', 'Item ' + m.group(1))
     if loc == 'Anexo II, quadro': return ('Anexo II', 'Quadro de classificação de risco')
     if loc == 'Anexo II, critérios gerais': return ('Anexo II', 'Critérios gerais do guia')
+    if loc.startswith('Capes, '): return ('Portaria Capes 494/2026', loc[7:])
     return ('Resolução', loc)
 erros = []
 assunto_de = {n: chave for chave, _, nucleos in base.ASSUNTOS for n in (nucleos + ' ' + sit_pos.NUCLEOS.get(chave, '') + ' ' + sit_gra.NUCLEOS.get(chave, '') + ' ' + sit_bas.NUCLEOS.get(chave, '') + ' ' + sit_prof.NUCLEOS.get(chave, '') + ' ' + sit_ge.NUCLEOS.get(chave, '') + ' ' + sit_fa.NUCLEOS.get(chave, '')).split()}
@@ -140,8 +153,12 @@ for n, s in enumerate(sits):
         else: db.execute('INSERT INTO situacao_dispositivo VALUES(?,?,?)', (s['id'], i, r[0][0]))
     # todo "art. N" citado no texto precisa existir entre os dispositivos da ficha
     corpo = s['resposta'] + ' ' + s['motivo'] + ' ' + s['acao']
-    citados = set(int(x) for x in re.findall(r'art\. (\d+)', corpo))
+    # "Portaria Capes 494/2026, art. N" cita a Portaria; "art. N" sozinho cita a resolução.
+    citados = set(int(m.group(1)) for m in re.finditer(r'art\. (\d+)', corpo) if not corpo[:m.start()].endswith(('Portaria Capes 494/2026, ', 'da Portaria, ')))
     ligados = set(int(re.match(r'Art\. (\d+)', l).group(1)) for l in s['disp'] if l.startswith('Art.'))
+    capes_cit = set(int(m.group(1)) for m in re.finditer(r'(?:Portaria Capes 494/2026|da Portaria), art\. (\d+)', corpo))
+    capes_lig = set(int(re.match(r'Capes, Art\. (\d+)', l).group(1)) for l in s['disp'] if l.startswith('Capes, '))
+    if capes_cit - capes_lig: erros.append(f"{s['id']}: texto cita a Portaria Capes, art. {sorted(capes_cit - capes_lig)} sem dispositivo ligado")
     # o mesmo vale para os anexos: verbete citado e menção ao Anexo II precisam do dispositivo ligado
     verbetes = set(re.findall(r'verbete (\d+)', corpo)) - set(l.split()[-1] for l in s['disp'] if l.startswith('Glossário'))
     if verbetes: erros.append(f"{s['id']}: texto cita verbete {sorted(verbetes)} sem dispositivo ligado")

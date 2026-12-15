@@ -1,8 +1,8 @@
 # Pode isso, Jane? | IA na educação segundo a Resolução CNE/CP nº 1/2026
 
-Aplicativo de **Itamar Freitas**, versão **5.25**, de 3 de dezembro de 2026, preparado com assistência de IA.
+Aplicativo de **Itamar Freitas**, versão **5.26**, de 15 de dezembro de 2026, preparado com assistência de IA.
 
-O Jane responde a dúvidas práticas sobre o uso de inteligência artificial na escola e na universidade, com base na [Resolução CNE/CP nº 1, de 11 de novembro de 2026](https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf). A pessoa escolhe o perfil, o assunto e a situação, ou escreve a dúvida, e recebe uma ficha com o que a norma permite, exige ou proíbe, sempre com o artigo que fundamenta a resposta.
+O Jane responde a dúvidas práticas sobre o uso de inteligência artificial na escola e na universidade, com base na [Resolução CNE/CP nº 1, de 11 de novembro de 2026](https://www.gov.br/mec/pt-br/cne/2026/novembro-2026/rcp001_26.pdf). A pessoa escolhe o perfil, o assunto e a situação, ou escreve a dúvida, e recebe uma ficha com o que a norma permite, exige ou proíbe, sempre com o artigo que fundamenta a resposta. Desde a versão 5.26, as fichas de mestrado e doutorado consideram também a [Portaria Capes nº 494, de 10 de dezembro de 2026](https://www.gov.br/capes/pt-br/centrais-de-conteudo/documentos/portaria-ia-capes.pdf/@@display-file/file), sobre IA na pós-graduação stricto sensu, na avaliação e no fomento da Capes.
 
 **O Jane não usa IA.** Funciona por regras escritas à mão e por um banco SQLite que roda no próprio navegador (WebAssembly). Nada do que a pessoa escreve sai do aparelho.
 
@@ -10,7 +10,7 @@ Versão em uso: https://iaeduca.online/jane/
 
 ## Perfis
 
-Estudante (fundamental e médio, graduação, pós-graduação), professor (fundamental e médio; graduação e pós-graduação), gestor escolar e pai, mãe ou responsável. São 314 fichas no total.
+Estudante (fundamental e médio, graduação, pós-graduação), professor (fundamental e médio; graduação e pós-graduação), gestor escolar e pai, mãe ou responsável. São 325 fichas no total, 10 delas no assunto "Portaria da Capes (mestrado e doutorado)".
 
 ## Instale no celular
 

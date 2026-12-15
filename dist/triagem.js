@@ -337,7 +337,7 @@ function triar(original, selecionado, base) {
  if (saida.definicao && !temIA && !temSistema) return {...saida, tipo: 'definicao'};
  const citaNorma = /\b(resolucao|cne|diretrizes)\b/.test(texto);
  const alunoFalando = adultos.includes(selecionado) && !familias.includes(selecionado) && /\b(meu|minha) (prof\w*|fessor\w*|orientador\w*)\b.{0,80}\b(me deu|minha nota|meu trabalho|me zerou|me reprovou)\b/.test(texto);
- const temTema = ['assistiva', 'politica', 'formacao', 'treinar_modelo', 'predicao', 'substituir', 'ead', 'atendimento', 'panorama'].some(c => presentes.has(c))
+ const temTema = ['assistiva', 'politica', 'formacao', 'treinar_modelo', 'predicao', 'substituir', 'ead', 'atendimento', 'panorama', 'portaria_capes', 'oculto', 'sucupira'].some(c => presentes.has(c))
   || (presentes.has('prazo') && citaNorma) || (docentesNovos.includes(selecionado) && temasDocente.some(c => presentes.has(c))) || (presentes.has('infantil') && (temSistema || citaNorma || presentes.has('conversar'))) || (presentes.has('publicidade') && temSistema)
   || ('gestorEscolar' in base.perfis && (selecionado === 'gestorEscolar' || (!selecionado && base.papeis.some(p => p.perfil === 'gestor' && p.re.test(texto)))) && (temasGestor.some(c => presentes.has(c)) || (presentes.has('ge_pequena') && /\bcumprir\b/.test(texto))))
   || ('responsavel' in base.perfis && (selecionado === 'responsavel' || (!selecionado && base.papeis.some(p => p.perfil === 'familia' && p.re.test(texto)))) && (temasResponsavel.some(c => presentes.has(c)) || (citaNorma && presentes.has('fa_reclamar'))));

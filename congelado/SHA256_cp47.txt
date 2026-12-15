@@ -1,0 +1,2 @@
+732ede4c61fe420db84329b1f6c624a9d479d8d2b5f40356c9ec31b54e2ade2f  perguntas_cp47.json
+congelada antes do código da v5.26, Tue Dec 15 15:03:09 UTC 2026

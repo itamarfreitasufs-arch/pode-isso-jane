@@ -34,6 +34,7 @@ Para mudar uma ficha, edite o arquivo `construir/sit_*.py` do perfil, reconstrua
 |---|---|
 | `bash testes/todas.sh` | Baterias congeladas sobre `app/`: caixa de busca (c44, r24, x44, y58, z77, s49, u54, v56, w38), linha de apoio e formulário (t95, e60, g60, gf110). |
 | `bash testes/pos.sh` | Monta `app/` e roda p48 e a coerência interna (cada ficha encontrada pela própria pergunta-exemplo). |
+| `node testes/rodar.cjs app congelado/perguntas_cp47.json exec/cp47.json` e `python3 -I congelado/pontuar.py congelado/perguntas_cp47.json exec/cp47.json` | Bateria da Portaria Capes nº 494/2026 (5.26). |
 | `bash testes/tudo.sh` | Reconstrói `dist/norma.sqlite` com todos os perfis, antigos inclusive, e roda q42, n46, a62, h16 e a coerência interna. |
 
 Os resultados vão para `exec/` (fora do controle de versão). Cada linha `FALHA` mostra o critério que não foi atendido. As falhas esperadas estão em [AVALIACAO.md](AVALIACAO.md).

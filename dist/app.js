@@ -11,11 +11,13 @@ function element(tag, text, className) {
 
 // Nome do dispositivo como a pessoa o procura: artigo, verbete do Glossário ou Guia de Risco.
 function nomeDispositivo(row) {
+ if (row.secao === 'Portaria Capes 494/2026') return 'Portaria Capes nº 494/2026 · ' + row.localizador;
  if (row.secao === 'Anexo I') return 'Glossário (Anexo I) · ' + row.localizador.replace(/^Item /, 'verbete ');
  if (row.secao === 'Anexo II') return 'Guia de Risco (Anexo II) · ' + row.localizador;
  return [row.secao, row.localizador].join(' · ');
 }
 function rotuloFonte(d) {
+ if (d.secao === 'Portaria Capes 494/2026') return 'Portaria Capes, art. ' + d.artigo;
  if (d.secao === 'Anexo I') return 'Glossário (verbete ' + d.localizador.replace(/^Item /, '') + ')';
  if (d.secao === 'Anexo II') return 'Anexo II';
  return 'art. ' + d.artigo;
@@ -203,7 +205,8 @@ function mostrarFicha(base, ficha, adicionar = false, focar = true) {
  bloco(artigo, 'Por quê?', element('p', s.motivo));
  if (s.dispositivos.length) {
   const fontes = element('details', '', 'norma');
-  fontes.append(element('summary', 'Ler na resolução: ' + [...new Set(s.dispositivos.map(rotuloFonte))].join(', ')));
+  const comPortaria = s.dispositivos.some(d => d.secao === 'Portaria Capes 494/2026');
+  fontes.append(element('summary', (comPortaria ? 'Ler na resolução e na portaria: ' : 'Ler na resolução: ') + [...new Set(s.dispositivos.map(rotuloFonte))].join(', ')));
   s.dispositivos.forEach(row => fontes.append(sourceDetails(row)));
   artigo.append(fontes);
  }

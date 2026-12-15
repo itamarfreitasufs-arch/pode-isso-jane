@@ -2,6 +2,14 @@
 
 Resumo, da mais nova para a mais antiga. As notas completas de cada versão, com as baterias e os critérios, estão em [docs/historico_detalhado.md](docs/historico_detalhado.md).
 
+## 5.26 (15/12/2026)
+- Portaria Capes nº 494, de 10/12/2026 (DOU 14/12/2026), sobre IA na pós-graduação stricto sensu, na avaliação e no fomento da Capes. O texto entra no banco na seção `Portaria Capes 494/2026` (121 dispositivos, `construir/portaria_capes.py` e `construir/portaria_capes_494_2026.txt`), e as fichas citam seus dispositivos como `Capes, Art. 9º, § 2º`. O gerador confere as citações das duas normas separadamente ("art. N" é da resolução; "Portaria Capes 494/2026, art. N" ou "da Portaria, art. N" é da Portaria).
+- Assunto novo "Portaria da Capes (mestrado e doutorado)" com 10 fichas: IA na defesa, banca e defesa, formação em IA no programa, texto oculto e injeção de prompt, avaliador e parecerista da Capes, dados oficiais (Sucupira), relatório de bolsa e prestação de contas, hipótese e projeto, panorama da Portaria e o que o programa precisa fazer.
+- 40 fichas existentes de pós-graduação e de professor do superior ajustadas (declaração no próprio trabalho, detector, banca, autoria, referências falsas, prazos e outras). Seis delas também aparecem para graduação ou professor da educação básica; o acréscimo começa por "No mestrado e no doutorado". Textos em `construir/capes_v526.json`, aplicados por `construir/sit_v526.py`.
+- Busca: conceitos novos (defesa, portaria da Capes, conteúdo oculto, parecer para a Capes, Sucupira, relatório de bolsa, hipótese, literacia, coordenação de programa); "sou coordenador de pós" passa a falar como professor do superior, e não como gestor escolar. A caixa "Consultar a norma" continua consultando só a resolução.
+- Tela: fontes da ficha com "Ler na resolução e na portaria" quando há dispositivo da Portaria.
+- Bateria cp47, congelada antes do código (hash em `congelado/SHA256_cp47.txt`): 5.25 com 2/47; 5.26 com 45/47. `testes/todas.sh` idêntica à da 5.25; d24 24/24, k06 6/6; tudo.sh igual (q42, n46, a62 61/62, h16); coerência interna 369/372 (as três falhas de antes).
+
 ## 5.25 (27/11/2026, com acréscimos até 03/12/2026)
 - Caso real de estudante que refez o trabalho por causa da porcentagem do detector: ficha nova `sup_refazer` (graduação e pós, "Em parte"); `pf_detector` trata também de baixar a nota e mandar refazer; conceito `refazer` e conceito `detector` ampliado ("muita porcentagem de alta de IA"). Textos em `construir/sit_v525.py`, aplicados em `build.py` depois dos da 5.23.
 - Queixa de nota, reprovação ou refazer sem menção a IA recebe a mensagem `nota_sem_ia`, sem fichas.

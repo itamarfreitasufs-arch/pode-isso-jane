@@ -1,4 +1,4 @@
-# Histórico detalhado das versões 5.9 a 5.25
+# Histórico detalhado das versões 5.9 a 5.26
 
 Notas de trabalho escritas a cada versão, na ordem em que foram registradas. O resumo, da mais nova para a mais antiga, está em `CHANGELOG.md`. Nomes de pasta antigos: `dist_pos/` é hoje `app/`; os scripts de `publicar/` (envio ao servidor e remendos `c5xx.py`, já aplicados às fontes) não fazem parte desta distribuição, exceto `ui.cjs`, `ui2.cjs` e `todas.sh` (agora em `testes/`) e os geradores de bateria (agora em `congelado/geradores/`).
 
@@ -188,3 +188,10 @@ Relato real de estudante de graduação que refez o trabalho por causa da porcen
 - Caixa "Consultar a norma" com `maxlength` 600 (o campo livre do formulário está oculto desde a v5.6, então o relato só entra pela caixa, que cortava em 200).
 - Baterias d24 e k06, congeladas antes: v5.24 9/24 e 1/6; v5.25 24/24 e 6/6. todas.sh idêntica; proprias 356/359.
 - Acréscimos publicados depois: botão "Voltar" (`dist/voltar.js`) e frase de apresentação no cabeçalho; em 03/12/2026, o link da resolução no rodapé passou do DOU (que levava a uma página quebrada do mecnormas) para o PDF oficial do CNE no gov.br.
+
+## v5.26 (15/12/2026): Portaria Capes nº 494/2026
+- Pedido do autor: ler a Portaria Capes nº 494/2026 (DOU 14/12/2026), criticá-la frente à Resolução CNE/CP nº 1/2026 e atualizar o app.
+- Banco: 121 dispositivos da Portaria na seção própria; gerador valida as citações das duas normas em separado.
+- Fichas: 10 novas no assunto "Portaria da Capes (mestrado e doutorado)" e 40 ajustes nos perfis de pós-graduação e de professor do superior (`construir/capes_v526.json`, `construir/sit_v526.py`).
+- Baterias: cp47 congelada antes (5.25 2/47; 5.26 45/47); todas.sh idêntica; d24 24/24; k06 6/6; tudo.sh igual; p48 44/48 (P35 e P48 com gabarito superado pela Portaria); coerência 369/372.
+

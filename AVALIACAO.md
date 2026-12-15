@@ -39,6 +39,10 @@ Testes com Playwright, emulando Pixel 7 e iPhone 14: nenhum erro de instalabilid
 
 Baterias d24 (situações relatadas) e k06 (relato inteiro na caixa "Consultar a norma"), congeladas antes da correção (hash em `congelado/SHA256_d24.txt`): 5.24 com 9/24 e 1/6; 5.25 com 24/24 e 6/6. `testes/todas.sh` com saída idêntica à da 5.24; 1.107 respostas antigas iguais, salvo `pf_detector`, que mudou de propósito; exemplos próprios 356/359.
 
+## Portaria Capes nº 494/2026 (5.26)
+
+Bateria cp47 (perguntas-exemplo das 10 fichas novas, escritas junto com os textos, e três controles), congelada antes do código em `congelado/SHA256_cp47.txt`: 5.25 com 2/47; 5.26 com 45/47. Falhas que ficam: CP07 ("posso pedir pra IA dar a nota da dissertação?", professor) recebe a ficha de correção por IA, que também responde à pergunta; CP47 é um controle cujo critério foi mal escrito (a 5.25 dava a mesma ficha). `testes/todas.sh` com saída idêntica à da 5.25; d24 24/24 e k06 6/6; tudo.sh igual. p48 passa de 46/48 para 44/48 por mudança de gabarito: P35 ("a capes aceita relatório de bolsa feito com IA?") pedia "a resolução não rege", e hoje a Portaria rege, com ficha própria; P48 ("pedir pra IA defender a tese no meu lugar") pedia a ficha de autoria e hoje recebe a da defesa, que diz "Não". Coerência interna 369/372 (as três falhas de antes).
+
 ## Falhas conhecidas
 
 - c44 C10 e r24 R07: critérios estreitos (a ficha certa aparece, com outras palavras).
