@@ -192,6 +192,7 @@ Relato real de estudante de graduação que refez o trabalho por causa da porcen
 ## v5.26 (15/12/2026): Portaria Capes nº 494/2026
 - Pedido do autor: ler a Portaria Capes nº 494/2026 (DOU 14/12/2026), criticá-la frente à Resolução CNE/CP nº 1/2026 e atualizar o app.
 - Banco: 121 dispositivos da Portaria na seção própria; gerador valida as citações das duas normas em separado.
+- Oito fichas comuns a perfis fora do stricto sensu foram divididas (original sem mudança; cópia `<id>_capes` com a Portaria para pós e professor do superior), por decisão do autor no mesmo dia.
 - Fichas: 10 novas no assunto "Portaria da Capes (mestrado e doutorado)" e 40 ajustes nos perfis de pós-graduação e de professor do superior (`construir/capes_v526.json`, `construir/sit_v526.py`).
 - Baterias: cp47 congelada antes (5.25 2/47; 5.26 45/47); todas.sh idêntica; d24 24/24; k06 6/6; tudo.sh igual; p48 44/48 (P35 e P48 com gabarito superado pela Portaria); coerência 369/372.
 

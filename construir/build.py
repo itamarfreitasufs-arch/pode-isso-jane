@@ -115,10 +115,22 @@ for depois_de, ficha in sit_v525.NOVAS:
     assert len(pos) == 1, depois_de
     sits.insert(pos[0] + 1, ficha)
 # v5.26: Portaria Capes nº 494/2026: ajustes (textos e dispositivos da Portaria) e fichas novas.
+# Ficha que também aparece fora do stricto sensu (graduação, professor da educação básica) é dividida em duas:
+# a original, sem mudança, para esses perfis; uma cópia com o texto da Portaria (id + '_capes') para pós e professor do superior.
+STRICTO = {'pos', 'profSuperior', 'docenteSuperior', 'orientador'}
 for id_, (campos, capes) in sit_v526.AJUSTES.items():
     alvo = [s for s in sits if s['id'] == id_]
     assert len(alvo) == 1, id_
-    alvo[0].update(campos); alvo[0]['disp'] = list(alvo[0]['disp']) + capes
+    s0 = alvo[0]
+    fora = [p for p in s0['perfis'] if p not in STRICTO]
+    if fora and any(p in STRICTO for p in s0['perfis']):
+        copia = dict(s0, id=id_ + '_capes', perfis=[p for p in s0['perfis'] if p in STRICTO],
+                     sinal=s0.get('sinal') or sit_novas.CARTOES.get(id_, (base.sinal(id_),))[0], modelo=s0.get('modelo') or base.MODELOS.get(id_, ''))
+        copia.update(campos); copia['disp'] = list(s0['disp']) + capes
+        s0['perfis'] = fora
+        sits.insert(sits.index(s0) + 1, copia)
+    else:
+        s0.update(campos); s0['disp'] = list(s0['disp']) + capes
 sits.extend(sit_v526.NOVAS)
 # a ficha das vírgulas abre a lista de "Avisar ou declarar o uso"
 _rev = [s for s in sits if s['id'] == 'gr_revisao'][0]; sits.remove(_rev)
