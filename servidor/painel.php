@@ -63,7 +63,7 @@ td.n,th.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 p.nota{color:var(--suave);font-size:.85rem}
 </style></head><body><main>
 <h1>Contador do Pode isso, Jane?</h1>
-<p class="sub">Atualizado em <?= $h(date('d/m/Y H:i')) ?> (Brasília). Página só para você: não aparece no app.</p>
+<p class="sub">Atualizado em <?= $h(date('d/m/Y H:i')) ?> (Brasília). Página só para você: não aparece no app. <a href="<?= $h('painel_sugestoes.php?' . http_build_query(['k' => $_GET['k']])) ?>">Ver as sugestões</a></p>
 <div class="totais">
 <div><b><?= $num($tot['visita']) ?></b><span>visitas</span></div>
 <div><b><?= $num($tot['ficha']) ?></b><span>fichas abertas</span></div>

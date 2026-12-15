@@ -2,6 +2,16 @@
 
 Resumo, da mais nova para a mais antiga. As notas completas de cada versão, com as baterias e os critérios, estão em [docs/historico_detalhado.md](docs/historico_detalhado.md).
 
+## 5.27 (15/12/2026)
+
+- Módulo para quem usa ajudar a melhorar o Jane, em duas partes:
+  - Página `teste-e-ficha.html` ("Teste e ficha do testador"), adaptada da página de mesmo nome do BH.Correção pós-defesa (iaeduca.online/correcao/teste-e-ficha.html): mostra os testes já feitos (teste com graduandos de 26/11/2026, baterias congeladas), com ressalvas, e a ficha do testador com perfil, cinco perguntas sobre os erros do Jane (situações consultadas, respostas erradas ou incompletas, situações não achadas, frases difíceis, quanto ajudou de 0 a 10) e um comentário opcional. Diferente do modelo, a ficha é enviada ao servidor, sem copiar e mandar por e-mail. Link no rodapé do app: "Ajude a melhorar o Jane: teste e ficha do testador".
+  - No fim de cada ficha, a caixa fechada "Sugerir melhoria nesta resposta" (resposta errada ou incompleta, texto difícil, minha situação é outra, outra sugestão), que leva junto o perfil, o assunto e o código da ficha.
+- `servidor/sugestao.php` grava as duas em `sugestoes/AAAA-MM.jsonl`: dia, hora, versão, perfil, assunto, código da ficha, tipo, texto e, na ficha do testador, os cinco números. Não grava IP, navegador nem cookie; apaga do texto e-mails e números com 8 ou mais algarismos (CPF, telefone, matrícula); campo-isca contra robôs; limite de 2 MB por mês. Nada do que a pessoa digitou nas outras caixas vai junto.
+- `servidor/painel_sugestoes.php?k=CHAVE` (mesma chave do contador): totais das fichas do testador, fichas mais apontadas, sugestões das mais novas às mais antigas com filtro por tipo e link para a ficha, e planilha CSV. O painel do contador ganhou o link "Ver as sugestões".
+- Rodapé: no celular, os links da Resolução e da Portaria ficavam colados; agora cada um ocupa a sua linha.
+- Baterias: `testes/todas.sh` com saída idêntica à da 5.26; banco sem mudança (mesmo SHA-256). `testes/montar_app.sh` copia também `teste-e-ficha.html`.
+
 ## 5.26 (rodapé)
 
 - Rodapé com link para a Portaria Capes nº 494/2026 (PDF oficial da Capes), ao lado da Resolução.

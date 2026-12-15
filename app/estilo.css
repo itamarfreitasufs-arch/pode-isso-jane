@@ -281,3 +281,18 @@ footer{padding-top:12px}
 .instala .go{background:var(--verde-jane);color:#fff;font-weight:700}
 .instala .no{background:transparent;color:var(--tinta-suave)}
 @media print{.instala,#instala-link{display:none!important}}
+
+/* Sugestões: no fim de cada ficha e no rodapé */
+.result>.sugerir{margin-top:0;margin-bottom:12px;border-top:1px solid var(--linha);font-size:.92rem}
+.sugerir>summary{font-weight:500;color:var(--tinta-suave)}
+.sugerir form{padding:2px 0 10px;text-align:left}
+.sugerir fieldset{margin:6px 0 12px;padding:8px 12px}
+.sugerir legend{font-size:.86rem;color:var(--tinta-suave);padding:0 4px}
+.sugerir .opcao{font-weight:400;display:flex;gap:8px;align-items:center;min-height:40px;line-height:1.3}
+.sugerir .opcao input{width:18px;height:18px;flex:none;margin:0;accent-color:var(--verde-jane)}
+.sugerir textarea{display:block;width:100%;min-height:84px;padding:10px;border:1px solid #9eaaa0;border-radius:8px;background:white;color:var(--tinta);margin-top:6px;resize:vertical}
+.sugerir .hint{margin:6px 0 10px}
+.sugerir .primary{font-size:1rem;padding:10px 18px}
+.sugerir .isca{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.sugerir .enviada{margin:6px 0 12px;color:var(--verde-jane);font-weight:600}
+@media print{.sugerir{display:none!important}}

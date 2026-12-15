@@ -17,3 +17,11 @@ Por GET, `conta.php` devolve só o total de visitas, que o app mostra discreto n
 ## Painel
 
 `painel.php?k=CHAVE` mostra os totais por dia, por perfil e por ficha. A chave fica em `contagem/chave.txt`, que **você cria no servidor** com uma sequência aleatória de pelo menos 12 caracteres (por exemplo, a saída de `openssl rand -hex 16`). Nunca coloque esse arquivo no repositório; o `.gitignore` já o exclui. O `.htaccess` fecha a pasta `contagem/` ao navegador.
+
+## Sugestões (desde a 5.27)
+
+Copie também `sugestao.php`, `painel_sugestoes.php` e a pasta `sugestoes/` (com o `.htaccess`) para a mesma pasta de `app/`. O servidor precisa permitir que o PHP grave em `sugestoes/`.
+
+No fim de cada ficha, a pessoa pode abrir a caixa "Sugerir melhoria nesta resposta"; na página `teste-e-ficha.html`, preencher a ficha do testador (cinco números e um comentário). `sugestao.php` grava em `sugestoes/AAAA-MM.jsonl` o dia, a hora, a versão do app, o perfil, o assunto, o código da ficha aberta, o tipo escolhido e o texto. **Não grava IP, navegador nem cookie**; e-mails e números com 8 ou mais algarismos (CPF, telefone, matrícula) são trocados por `[e-mail removido]` e `[número removido]` antes de gravar. Um campo invisível recusa robôs, e cada mês aceita até 2 MB.
+
+`painel_sugestoes.php?k=CHAVE` (a mesma chave de `contagem/chave.txt`) lista as sugestões, com filtro por tipo e planilha CSV. Para apagar uma sugestão, apague a linha no arquivo do mês.

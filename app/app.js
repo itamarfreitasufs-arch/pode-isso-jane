@@ -1,3 +1,4 @@
+const VERSAO = '5.27';
 const resultArea = document.querySelector('#results');
 const status = document.querySelector('#status');
 const apoio = document.querySelector('#apoio');
@@ -167,6 +168,79 @@ function contarFicha(perfil, id) {
  contar('ficha', perfil, id);
 }
 
+// Sugestões (sugestao.php): só o que a pessoa escreve de propósito nesta caixa, com o perfil, o assunto e o
+// código da ficha aberta. Nada do que ela digitou em outras caixas vai junto; sem cookie, sem identificador.
+const TIPOS_FICHA = ['A resposta está errada ou incompleta', 'O texto está difícil de entender', 'Minha situação é outra', 'Outra sugestão'];
+function formSugestao(contexto) {
+ const caixa = element('details', '', 'sugerir no-print');
+ caixa.append(element('summary', 'Sugerir melhoria nesta resposta'));
+ const form = element('form');
+ form.noValidate = true;
+ const grupo = element('fieldset');
+ grupo.append(element('legend', 'O que você quer apontar?'));
+ TIPOS_FICHA.forEach((tipo, i) => {
+  const rotulo = element('label', '', 'opcao');
+  const radio = document.createElement('input');
+  radio.type = 'radio';
+  radio.name = 'tipo';
+  radio.value = tipo;
+  radio.checked = i === 0;
+  rotulo.append(radio, element('span', ' ' + tipo));
+  grupo.append(rotulo);
+ });
+ const campoId = 'sug-' + Math.random().toString(36).slice(2, 8);
+ const rotuloTexto = element('label', 'O que mudaria nesta resposta?');
+ rotuloTexto.htmlFor = campoId;
+ const texto = document.createElement('textarea');
+ texto.id = campoId;
+ texto.maxLength = 600;
+ texto.rows = 3;
+ // Campo escondido: quem preenche é robô.
+ const isca = document.createElement('input');
+ isca.name = 'site';
+ isca.tabIndex = -1;
+ isca.autocomplete = 'off';
+ isca.className = 'isca';
+ isca.setAttribute('aria-hidden', 'true');
+ const aviso = element('p', 'Não escreva nome, CPF, e-mail, telefone nem o nome da escola ou da instituição. A sugestão é anônima e não recebe resposta; ela é lida antes de cada nova versão.', 'hint');
+ const botao = element('button', 'Enviar sugestão', 'primary');
+ botao.type = 'submit';
+ const situacao = element('p', '', 'hint');
+ situacao.setAttribute('role', 'status');
+ form.append(grupo, rotuloTexto, texto, isca, aviso, botao, situacao);
+ form.onsubmit = async event => {
+  event.preventDefault();
+  const escrito = texto.value.trim();
+  if (escrito.length < 5) {
+   situacao.textContent = 'Escreva a sugestão antes de enviar.';
+   texto.focus();
+   return;
+  }
+  const c = contexto();
+  const dados = new URLSearchParams({t: form.querySelector('input[name=tipo]:checked')?.value ?? '', x: escrito.slice(0, 600), v: VERSAO, site: isca.value});
+  if (PERFIS_CONTADOS.includes(c.p)) dados.set('p', c.p);
+  if (/^[a-z0-9_]{1,40}$/.test(c.a ?? '')) dados.set('a', c.a);
+  if (/^[a-z0-9_]{1,40}$/.test(c.f ?? '')) dados.set('f', c.f);
+  botao.disabled = true;
+  situacao.textContent = 'Enviando…';
+  try {
+   if (!/^https?:$/.test(location.protocol)) throw new Error('fora do servidor');
+   const resposta = await fetch('sugestao.php', {method: 'POST', body: dados});
+   if (!resposta.ok) throw new Error(String(resposta.status));
+   const feito = element('p', 'Obrigado! Sua sugestão foi recebida.', 'enviada');
+   feito.setAttribute('role', 'status');
+   form.replaceWith(feito);
+   feito.tabIndex = -1;
+   feito.focus();
+  } catch (erro) {
+   botao.disabled = false;
+   situacao.textContent = 'Não foi possível enviar agora. Confira a internet e tente de novo.';
+  }
+ };
+ caixa.append(form);
+ return caixa;
+}
+
 function mostrarFicha(base, ficha, adicionar = false, focar = true) {
  const s = ficha.situacao;
  const artigo = element('article', '', 'card result sinal-' + s.sinal);
@@ -210,6 +284,7 @@ function mostrarFicha(base, ficha, adicionar = false, focar = true) {
   s.dispositivos.forEach(row => fontes.append(sourceDetails(row)));
   artigo.append(fontes);
  }
+ artigo.append(formSugestao(() => ({p: ficha.perfil || nivelSelecionado.value, a: s.assunto, f: s.id})));
  artigo.tabIndex = -1;
  if (adicionar) resultArea.append(artigo);
  else {

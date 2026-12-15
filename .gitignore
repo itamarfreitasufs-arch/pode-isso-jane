@@ -4,3 +4,4 @@ __pycache__/
 *.pyc
 servidor/contagem/*.json
 servidor/contagem/chave.txt
+servidor/sugestoes/*.jsonl
