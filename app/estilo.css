@@ -296,3 +296,11 @@ footer{padding-top:12px}
 .sugerir .isca{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .sugerir .enviada{margin:6px 0 12px;color:var(--verde-jane);font-weight:600}
 @media print{.sugerir{display:none!important}}
+
+/* Cartão "Ajude a melhorar o Jane" (padrão dos sites da IAEduca: cartão com botão para a ficha do testador) */
+.ajude{border-left:5px solid var(--amarelo-cartao)}
+.ajude .olho{margin:0 0 4px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave)}
+.ajude p{margin:0 0 14px}
+.botao-ajude{display:inline-flex;align-items:center;min-height:44px;padding:10px 18px;border-radius:9px;background:var(--verde-jane);color:#fff;font-weight:700;text-decoration:none}
+.botao-ajude:hover,.botao-ajude:focus-visible{text-decoration:underline}
+@media print{.ajude{display:none!important}}
