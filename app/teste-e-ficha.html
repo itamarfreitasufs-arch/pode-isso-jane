@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Teste e ficha do testador · Pode isso, Jane?</title>
+<title>Ficha do avaliador · Pode isso, Jane?</title>
 <meta name="theme-color" content="#133b32">
 <link rel="icon" type="image/png" href="icones/icone-192.png">
 <link rel="stylesheet" href="estilo.css?v=34">
@@ -41,10 +41,10 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
 </head>
 <body class="tf">
 <header><p class="brand">IA na educação <span class="sep" aria-hidden="true">·</span> <span class="junto">Resolução CNE/CP nº 1/2026</span></p><h1><span class="nome">Pode isso, Jane?</span> <span class="cards" aria-hidden="true"><i class="c-verde"></i><i class="c-amarelo"></i><i class="c-vermelho"></i></span></h1>
-<p class="proposta" style="margin-top:.6rem;font-size:1rem;line-height:1.45">Teste e ficha do testador. <a class="voltar-jane" href="./">Voltar ao Jane</a></p></header>
+<p class="proposta" style="margin-top:.6rem;font-size:1rem;line-height:1.45">Ficha do avaliador. <a class="voltar-jane" href="./">Voltar ao Jane</a></p></header>
 <main>
 
-<div class="cab" id="ficha"><h2>Ficha do testador</h2><span>6 perguntas</span></div>
+<div class="cab" id="ficha"><h2>Ficha do avaliador</h2><span>6 perguntas</span></div>
 <section class="card">
 <form id="f" class="ficha" novalidate>
 <p class="peq" style="margin-top:0">As perguntas são sobre os erros do Jane, e não sobre você. Não escreva nome, CPF, e-mail, telefone nem o nome da escola ou da instituição.</p>
@@ -101,7 +101,7 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
   var falta = ['q1', 'q2', 'q3', 'q4', 'q5'].filter(function (c) { return $(c).value === ''; })[0];
   if (falta) { aviso.textContent = 'Responda as perguntas de 1 a 5.'; $(falta).focus(); return; }
   var n = function (c, max) { var v = parseInt($(c).value, 10); return isNaN(v) ? '' : String(Math.max(0, Math.min(max, v))); };
-  var dados = new URLSearchParams({t: 'Ficha do testador', v: '5.27', p: $('perfil').value, site: $('site').value,
+  var dados = new URLSearchParams({t: 'Ficha do avaliador', v: '5.27', p: $('perfil').value, site: $('site').value,
    n1: n('q1', 999), n2: n('q2', 999), n3: n('q3', 999), n4: n('q4', 999), n5: n('q5', 10), x: $('coment').value.trim().slice(0, 600)});
   var botao = form.querySelector('.primary');
   botao.disabled = true;
@@ -112,7 +112,7 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
    feito.className = 'recebida';
    feito.setAttribute('role', 'status');
    feito.tabIndex = -1;
-   feito.textContent = 'Ficha recebida. Obrigado por testar o Jane!';
+   feito.textContent = 'Ficha recebida. Obrigado por avaliar o Jane!';
    form.replaceWith(feito);
    feito.focus();
   }).catch(function () {

@@ -297,7 +297,7 @@ footer{padding-top:12px}
 .sugerir .enviada{margin:6px 0 12px;color:var(--verde-jane);font-weight:600}
 @media print{.sugerir{display:none!important}}
 
-/* Cartão "Ajude a melhorar o Jane" (padrão dos sites da IAEduca: cartão com botão para a ficha do testador) */
+/* Cartão "Ajude a melhorar o Jane" (padrão dos sites da IAEduca: cartão com botão para a ficha do avaliador) */
 .ajude{border-left:5px solid var(--amarelo-cartao)}
 .ajude .olho{margin:0 0 4px;font-size:.78rem;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--tinta-suave)}
 .ajude p{margin:0 0 14px}

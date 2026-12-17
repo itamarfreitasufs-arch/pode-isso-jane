@@ -57,8 +57,8 @@ p.nota{color:var(--suave);font-size:.85rem}.peq{color:var(--suave);font-size:.82
 <?php if ($tipos): ?><nav><a href="<?= $h($q()) ?>">Todas</a><?php foreach ($tipos as $t => $n): ?><a href="<?= $h($q(['tipo' => $t])) ?>"><?= $h($t) ?> (<?= $n ?>)</a><?php endforeach; ?></nav><?php endif; ?>
 <?php $ft = array_values(array_filter($todas, fn($r) => is_array($r['notas'] ?? null))); if ($ft):
   $soma = fn($c) => array_sum(array_map(fn($r) => (int) ($r['notas'][$c] ?? 0), $ft)); ?>
-<h2>Fichas do testador</h2>
-<div class="tabela"><table><tr><th>Ficha do testador</th><th class="n">Total</th></tr>
+<h2>Fichas do avaliador</h2>
+<div class="tabela"><table><tr><th>Ficha do avaliador</th><th class="n">Total</th></tr>
 <tr><td>Fichas recebidas</td><td class="n"><?= count($ft) ?></td></tr>
 <tr><td>Situações consultadas</td><td class="n"><?= $soma('consultou') ?></td></tr>
 <tr><td>Respostas que pareceram erradas ou incompletas</td><td class="n"><?= $soma('errada') ?></td></tr>
@@ -77,7 +77,7 @@ p.nota{color:var(--suave);font-size:.85rem}.peq{color:var(--suave);font-size:.82
   $f = $r['ficha'] ?? ''; $p = $r['perfil'] ?? ''; $a = $r['assunto'] ?? '';
   $link = $f !== '' && $p !== '' && $a !== '' ? './#' . rawurlencode($p) . '/' . rawurlencode($a) . '/' . rawurlencode($f) : ''; ?>
 <tr><td class="n"><?= $h(implode('/', array_reverse(explode('-', $r['dia'] ?? '')))) ?><br><span class="peq"><?= $h($r['hora'] ?? '') ?> · v<?= $h($r['versao'] ?? '') ?></span></td>
-<td><?= $h(NOMES_PERFIS[$p] ?? 'Perfil não escolhido') ?><br><span class="peq"><?php if ($f !== ''): ?><?= $link ? '<a href="' . $h($link) . '" target="_blank" rel="noopener">' : '' ?><?= $h($perguntas[$f] ?? $f) ?><?= $link ? '</a>' : '' ?><?php else: ?><?= ($r['tipo'] ?? '') === 'Ficha do testador' ? 'Teste e ficha' : 'Caixa do rodapé' ?><?php endif; ?></span></td>
+<td><?= $h(NOMES_PERFIS[$p] ?? 'Perfil não escolhido') ?><br><span class="peq"><?php if ($f !== ''): ?><?= $link ? '<a href="' . $h($link) . '" target="_blank" rel="noopener">' : '' ?><?= $h($perguntas[$f] ?? $f) ?><?= $link ? '</a>' : '' ?><?php else: ?><?= ($r['tipo'] ?? '') === 'Ficha do avaliador' ? 'Teste e ficha' : 'Caixa do rodapé' ?><?php endif; ?></span></td>
 <td><b><?= $h($r['tipo'] ?? '') ?></b><?php if (is_array($r['notas'] ?? null)): $nt = $r['notas']; ?><br><span class="peq">consultou <?= (int) $nt['consultou'] ?> · errada <?= (int) $nt['errada'] ?> · não achou <?= (int) $nt['nao_achou'] ?> · frases difíceis <?= (int) $nt['dificeis'] ?> · ajudou <?= (int) $nt['ajudou'] ?>/10</span><?php endif; ?><br><?= $h($r['texto'] ?? '') ?></td></tr>
 <?php endforeach; ?></table></div>
 <p class="nota">A caixa não grava nome, IP, navegador nem cookie: só o dia, a hora, a versão, o perfil e a ficha abertos e o que a pessoa escreveu. E-mails e números com 8 ou mais algarismos (CPF, telefone, matrícula) são apagados do texto antes de gravar. Para apagar uma sugestão, apague a linha no arquivo sugestoes/AAAA-MM.jsonl pelo gerenciador de arquivos.</p>
