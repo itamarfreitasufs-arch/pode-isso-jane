@@ -31,6 +31,11 @@
 .ficha .isca{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
 .ficha .aviso{color:var(--tinta-suave);font-size:.92rem}
 .ficha .recebida{color:var(--verde-jane);font-weight:600;font-size:1.05rem}
+.testes{margin-top:28px}
+.testes>summary{flex-wrap:wrap;align-items:baseline;gap:2px 10px}
+.testes>summary .cab-s{font-family:Georgia,serif;font-size:1.2rem;font-weight:700;white-space:nowrap}
+.testes>summary .peq{flex-basis:100%;padding-left:20px;font-weight:400}
+.testes>.card{margin-top:8px}
 header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#fff;text-decoration:underline}
 </style>
 </head>
@@ -39,7 +44,25 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
 <p class="proposta" style="margin-top:.6rem;font-size:1rem;line-height:1.45">Teste e ficha do testador. <a class="voltar-jane" href="./">Voltar ao Jane</a></p></header>
 <main>
 
-<div class="cab"><h2>Testes feitos</h2><span>Nov. e dez. de 2026</span></div>
+<div class="cab" id="ficha"><h2>Ficha do testador</h2><span>6 perguntas</span></div>
+<section class="card">
+<form id="f" class="ficha" novalidate>
+<p class="peq" style="margin-top:0">As perguntas são sobre os erros do Jane, e não sobre você. Não escreva nome, CPF, e-mail, telefone nem o nome da escola ou da instituição.</p>
+<label><span>Com qual perfil você usou o Jane?</span>
+<select id="perfil"><option value="">Selecione</option><option value="basico">Estudante · fundamental e médio</option><option value="graduacao">Estudante · graduação</option><option value="pos">Estudante · pós-graduação</option><option value="profBasico">Professor · fundamental e médio</option><option value="profSuperior">Professor · graduação e pós-graduação</option><option value="gestorEscolar">Gestor escolar</option><option value="responsavel">Pai, mãe ou responsável</option></select></label>
+<label><span>1. Quantas situações você consultou?</span><input type="number" id="q1" min="0" max="999" inputmode="numeric"></label>
+<label><span>2. Em quantas a resposta pareceu errada ou incompleta?</span><input type="number" id="q2" min="0" max="999" inputmode="numeric"></label>
+<label><span>3. Em quantas você não achou a sua situação?</span><input type="number" id="q3" min="0" max="999" inputmode="numeric"></label>
+<label><span>4. Quantas frases você achou difíceis de entender?</span><input type="number" id="q4" min="0" max="999" inputmode="numeric"></label>
+<label><span>5. De 0 a 10, quanto o Jane ajudou?</span><input type="number" id="q5" min="0" max="10" inputmode="numeric"></label>
+<label><span>6. Que situação faltou, ou que frase estava errada ou confusa? (opcional)</span><textarea id="coment" maxlength="600" rows="3"></textarea></label>
+<input id="site" name="site" class="isca" tabindex="-1" autocomplete="off" aria-hidden="true">
+<div class="acoes"><button class="primary" type="submit">Enviar a ficha</button><button type="button" id="limpa">Limpar</button><span id="aviso" class="aviso" role="status"></span></div>
+<p class="peq">A ficha é anônima: vai só o que você marcou e escreveu, com o dia e a hora. Não recebe resposta; é lida antes de cada nova versão do Jane.</p>
+</form>
+</section>
+
+<details class="testes"><summary><span class="cab-s">Testes feitos</span> <span class="peq">nov. e dez. de 2026 · abra depois de responder</span></summary>
 <section class="card duas">
 <div>
 <p class="rot2"><strong>Estudantes de graduação</strong>, 26/11/2026: 17 respostas, nota média de 1 a 5</p>
@@ -60,27 +83,10 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
 <li>Ainda não houve teste com estudantes da educação básica, gestores e famílias.</li>
 <li>O Jane orienta; quem decide é a regra da sua instituição.</li>
 </ul>
-<p>Por isso o teste continua com você.</p>
+<p>Por isso o teste continua com você: <a href="#ficha">preencha a ficha</a>.</p>
 </div>
 </section>
-
-<div class="cab" id="ficha"><h2>Ficha do testador</h2><span>6 perguntas</span></div>
-<section class="card">
-<form id="f" class="ficha" novalidate>
-<p class="peq" style="margin-top:0">As perguntas são sobre os erros do Jane, e não sobre você. Não escreva nome, CPF, e-mail, telefone nem o nome da escola ou da instituição.</p>
-<label><span>Com qual perfil você usou o Jane?</span>
-<select id="perfil"><option value="">Selecione</option><option value="basico">Estudante · fundamental e médio</option><option value="graduacao">Estudante · graduação</option><option value="pos">Estudante · pós-graduação</option><option value="profBasico">Professor · fundamental e médio</option><option value="profSuperior">Professor · graduação e pós-graduação</option><option value="gestorEscolar">Gestor escolar</option><option value="responsavel">Pai, mãe ou responsável</option></select></label>
-<label><span>1. Quantas situações você consultou?</span><input type="number" id="q1" min="0" max="999" inputmode="numeric"></label>
-<label><span>2. Em quantas a resposta pareceu errada ou incompleta?</span><input type="number" id="q2" min="0" max="999" inputmode="numeric"></label>
-<label><span>3. Em quantas você não achou a sua situação?</span><input type="number" id="q3" min="0" max="999" inputmode="numeric"></label>
-<label><span>4. Quantas frases você achou difíceis de entender?</span><input type="number" id="q4" min="0" max="999" inputmode="numeric"></label>
-<label><span>5. De 0 a 10, quanto o Jane ajudou?</span><input type="number" id="q5" min="0" max="10" inputmode="numeric"></label>
-<label><span>6. Que situação faltou, ou que frase estava errada ou confusa? (opcional)</span><textarea id="coment" maxlength="600" rows="3"></textarea></label>
-<input id="site" name="site" class="isca" tabindex="-1" autocomplete="off" aria-hidden="true">
-<div class="acoes"><button class="primary" type="submit">Enviar a ficha</button><button type="button" id="limpa">Limpar</button><span id="aviso" class="aviso" role="status"></span></div>
-<p class="peq">A ficha é anônima: vai só o que você marcou e escreveu, com o dia e a hora. Não recebe resposta; é lida antes de cada nova versão do Jane.</p>
-</form>
-</section>
+</details>
 
 </main>
 <footer>

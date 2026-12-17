@@ -10,6 +10,7 @@ Resumo, da mais nova para a mais antiga. As notas completas de cada versão, com
 - `servidor/sugestao.php` grava as duas em `sugestoes/AAAA-MM.jsonl`: dia, hora, versão, perfil, assunto, código da ficha, tipo, texto e, na ficha do testador, os cinco números. Não grava IP, navegador nem cookie; apaga do texto e-mails e números com 8 ou mais algarismos (CPF, telefone, matrícula); campo-isca contra robôs; limite de 2 MB por mês. Nada do que a pessoa digitou nas outras caixas vai junto.
 - `servidor/painel_sugestoes.php?k=CHAVE` (mesma chave do contador): totais das fichas do testador, fichas mais apontadas, sugestões das mais novas às mais antigas com filtro por tipo e link para a ficha, e planilha CSV. O painel do contador ganhou o link "Ver as sugestões".
 - 16/12/2026: a entrada da ficha do testador deixou de ser só um link no rodapé e virou um cartão na tela inicial, abaixo de "Consultar a norma" ("Ajude a melhorar o Jane", com o botão "Quero ajudar a avaliar o Jane"), no padrão do botão "Quero ajudar a avaliar a skill" do BH.Correção.
+- 17/12/2026: na página da ficha, a ficha do testador vem primeiro; "Testes feitos" fica depois, recolhido, para que as notas anteriores não influenciem quem vai responder.
 - Rodapé: no celular, os links da Resolução e da Portaria ficavam colados; agora cada um ocupa a sua linha.
 - Baterias: `testes/todas.sh` com saída idêntica à da 5.26; banco sem mudança (mesmo SHA-256). `testes/montar_app.sh` copia também `teste-e-ficha.html`.
 
