@@ -2,6 +2,14 @@
 
 Resumo, da mais nova para a mais antiga. As notas completas de cada versão, com as baterias e os critérios, estão em [docs/historico_detalhado.md](docs/historico_detalhado.md).
 
+## 5.28 (18/12/2026)
+
+Correções a partir dos primeiros retornos da ficha do avaliador (17/12/2026: 5 fichas e 1 sugestão).
+- Ficha gr_declarar (graduação): a resposta passa a dizer em palavras simples o que costuma contar como ajuda relevante da IA (conteúdo, dados, análise, estrutura, código) e o que costuma não contar (vírgulas, ortografia), e que, sem regra do curso, quem decide primeiro é o próprio aluno; o motivo avisa que os exemplos são leitura prática, não lista da resolução. Responde à sugestão "a relevância da IA" e à dúvida do teste de 26/11 ("quem decide o que é relevante?").
+- Ficha do avaliador: quem marca resposta errada (pergunta 2) ou situação não achada (pergunta 3) precisa escrever na pergunta 6 qual foi. Duas fichas de 17/12 diziam só "fiz uma pergunta e ela não respondeu", sem dizer qual.
+- Caixa "Sugerir melhoria nesta resposta": o rótulo do texto muda com o tipo escolhido (em "Minha situação é outra", pede a situação em uma ou duas frases).
+- Baterias com saída idêntica à da 5.27.
+
 ## 5.27 (15/12/2026)
 
 - Módulo para quem usa ajudar a melhorar o Jane, em duas partes:

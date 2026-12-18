@@ -1,4 +1,4 @@
-const VERSAO = '5.27';
+const VERSAO = '5.28';
 const resultArea = document.querySelector('#results');
 const status = document.querySelector('#status');
 const apoio = document.querySelector('#apoio');
@@ -208,6 +208,13 @@ function formSugestao(contexto) {
  const situacao = element('p', '', 'hint');
  situacao.setAttribute('role', 'status');
  form.append(grupo, rotuloTexto, texto, isca, aviso, botao, situacao);
+ // v5.28: o rótulo do texto acompanha o tipo escolhido, para a sugestão chegar com o que falta saber.
+ const ROTULOS = {'A resposta está errada ou incompleta': 'O que está errado ou faltou nesta resposta?',
+  'O texto está difícil de entender': 'Que frase ficou difícil? Copie o trecho, se puder.',
+  'Minha situação é outra': 'Conte a sua situação em uma ou duas frases: o que aconteceu e o que você quer saber.',
+  'Outra sugestão': 'O que mudaria nesta resposta?'};
+ grupo.addEventListener('change', event => { rotuloTexto.textContent = ROTULOS[event.target.value] || 'O que mudaria nesta resposta?'; });
+ rotuloTexto.textContent = ROTULOS[TIPOS_FICHA[0]];
  form.onsubmit = async event => {
   event.preventDefault();
   const escrito = texto.value.trim();

@@ -55,7 +55,7 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
 <label><span>3. Em quantas você não achou a sua situação?</span><input type="number" id="q3" min="0" max="999" inputmode="numeric"></label>
 <label><span>4. Quantas frases você achou difíceis de entender?</span><input type="number" id="q4" min="0" max="999" inputmode="numeric"></label>
 <label><span>5. De 0 a 10, quanto o Jane ajudou?</span><input type="number" id="q5" min="0" max="10" inputmode="numeric"></label>
-<label><span>6. Que situação faltou, ou que frase estava errada ou confusa? (opcional)</span><textarea id="coment" maxlength="600" rows="3"></textarea></label>
+<label><span>6. Que situação faltou, ou que resposta estava errada ou confusa? Escreva a pergunta do jeito que fez ao Jane (obrigatória se marcou mais de zero na 2 ou na 3).</span><textarea id="coment" maxlength="600" rows="3"></textarea></label>
 <input id="site" name="site" class="isca" tabindex="-1" autocomplete="off" aria-hidden="true">
 <div class="acoes"><button class="primary" type="submit">Enviar a ficha</button><button type="button" id="limpa">Limpar</button><span id="aviso" class="aviso" role="status"></span></div>
 <p class="peq">A ficha é anônima: vai só o que você marcou e escreveu, com o dia e a hora. Não recebe resposta; é lida antes de cada nova versão do Jane.</p>
@@ -70,7 +70,7 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
 <div class="barra"><span>Entendi sem ajuda</span><span class="trilho"><i style="width:88%"></i></span><b>4,4</b></div>
 <div class="barra"><span>Confiaria no Jane</span><span class="trilho"><i style="width:88%"></i></span><b>4,4</b></div>
 <div class="barra"><span>Indicaria a um colega</span><span class="trilho"><i style="width:98%"></i></span><b>4,9</b></div>
-<p class="rot2" style="margin-top:18px"><strong>Perguntas trancadas antes do código</strong>, versão 5.27</p>
+<p class="rot2" style="margin-top:18px"><strong>Perguntas trancadas antes do código</strong>, versão 5.28</p>
 <div class="barra"><span>Baterias principais</span><span class="trilho"><i style="width:99%"></i></span><b>99%</b></div>
 <p class="peq">763 de 769 perguntas com a ficha certa. Na Portaria da Capes, 45 de 47.</p>
 </div>
@@ -100,8 +100,11 @@ header .voltar-jane{display:inline-block;padding:10px 0;font-weight:600;color:#f
   ev.preventDefault();
   var falta = ['q1', 'q2', 'q3', 'q4', 'q5'].filter(function (c) { return $(c).value === ''; })[0];
   if (falta) { aviso.textContent = 'Responda as perguntas de 1 a 5.'; $(falta).focus(); return; }
+  // v5.28: quem marcou resposta errada ou situação não achada escreve qual foi; sem isso não há o que corrigir.
+  if ((parseInt($('q2').value, 10) > 0 || parseInt($('q3').value, 10) > 0) && $('coment').value.trim().length < 10) {
+   aviso.textContent = 'Você marcou resposta errada ou situação não achada. Escreva na pergunta 6 qual foi, do jeito que perguntou ao Jane.'; $('coment').focus(); return; }
   var n = function (c, max) { var v = parseInt($(c).value, 10); return isNaN(v) ? '' : String(Math.max(0, Math.min(max, v))); };
-  var dados = new URLSearchParams({t: 'Ficha do avaliador', v: '5.27', p: $('perfil').value, site: $('site').value,
+  var dados = new URLSearchParams({t: 'Ficha do avaliador', v: '5.28', p: $('perfil').value, site: $('site').value,
    n1: n('q1', 999), n2: n('q2', 999), n3: n('q3', 999), n4: n('q4', 999), n5: n('q5', 10), x: $('coment').value.trim().slice(0, 600)});
   var botao = form.querySelector('.primary');
   botao.disabled = true;
